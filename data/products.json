@@ -2602,5 +2602,341 @@
       "remote": "https://assets.sainsburys-groceries.co.uk/gol/62/image.jpg",
       "inferred": true
     }
+  },
+  {
+    "id": "sbry-8223866",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/country-life-unsalted-butter-200g",
+    "name": "Country Life Unsalted Butter 200g",
+    "category": "Eggs & dairy",
+    "size": "200g",
+    "price": {
+      "gbp": 2.5,
+      "unit": "£12.50/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "10g",
+    "per100": {
+      "kcal": "747",
+      "fat": "82.7",
+      "sat": "54.7",
+      "carbs": "<0.5",
+      "sugars": "<0.5",
+      "fibre": null,
+      "protein": "0.5",
+      "salt": "<0.5"
+    },
+    "perServing": {
+      "kcal": "75",
+      "fat": "8.3",
+      "sat": "5.5",
+      "carbs": "<0.1",
+      "sugars": "<0.1",
+      "fibre": null,
+      "protein": "<0.5",
+      "salt": "<0.1"
+    },
+    "ingredients": "Unsalted butter (made with 100% British countryside milk, minimum 82% butterfat)",
+    "allergens": "Milk",
+    "prep": [],
+    "storage": "Keep refrigerated below 5°C. Suitable for freezing. Best before: see base.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8223866/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-7708694",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/philadelphia-light-low-fat-soft-cream-cheese-165g",
+    "name": "Philadelphia Light Low Fat Soft Cream Cheese 165g",
+    "category": "Eggs & dairy",
+    "size": "165g",
+    "price": {
+      "gbp": 2.25,
+      "unit": "£13.64/kg",
+      "nectarGbp": 1.35,
+      "asOf": "2026-10-19"
+    },
+    "servingLabel": "30g",
+    "per100": {
+      "kcal": "148",
+      "fat": "11",
+      "sat": "7.1",
+      "carbs": "5.2",
+      "sugars": "5.2",
+      "fibre": "<0.5",
+      "protein": "7.4",
+      "salt": "0.7"
+    },
+    "perServing": {
+      "kcal": "44",
+      "fat": "3.2",
+      "sat": "2.1",
+      "carbs": "1.5",
+      "sugars": "1.5",
+      "fibre": "<0.5",
+      "protein": "2.2",
+      "salt": "<0.5"
+    },
+    "ingredients": "Medium fat soft cheese, salt, stabilisers (locust bean gum, carrageenan), acid (citric acid)",
+    "allergens": "Milk (inferred from ingredients)",
+    "prep": [
+      "Spread on bread, or stir into pasta"
+    ],
+    "storage": "Keep refrigerated. Consume within 1 week of opening.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7708694/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-7522736",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-light-soft-cheese-250g",
+    "name": "Sainsbury's Light Soft Cheese 250g",
+    "category": "Eggs & dairy",
+    "size": "250g",
+    "price": {
+      "gbp": 1.65,
+      "unit": "£6.60/kg",
+      "nectarGbp": null,
+      "asOf": "2026-10-19"
+    },
+    "servingLabel": "30g",
+    "per100": {
+      "kcal": "155",
+      "fat": "11.0",
+      "sat": "7.6",
+      "carbs": "3.9",
+      "sugars": "3.9",
+      "fibre": "0.7",
+      "protein": "9.7",
+      "salt": "0.50"
+    },
+    "perServing": {
+      "kcal": "46",
+      "fat": "3.3",
+      "sat": "2.3",
+      "carbs": "1.2",
+      "sugars": "1.2",
+      "fibre": "<0.5",
+      "protein": "2.9",
+      "salt": "0.15"
+    },
+    "ingredients": "Medium fat soft cheese (cows' milk)",
+    "allergens": "Milk",
+    "prep": [],
+    "storage": "Keep refrigerated. Once opened use within 3 days. Do not freeze.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7522736/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-7708691",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/philadelphia-165g-protein-soft-cream-cheese-tub",
+    "name": "Philadelphia Protein Soft Cream Cheese 165g",
+    "category": "Eggs & dairy",
+    "size": "165g",
+    "price": {
+      "gbp": 2.25,
+      "unit": "£13.64/kg",
+      "nectarGbp": null,
+      "asOf": "2026-09-27"
+    },
+    "servingLabel": "30g",
+    "per100": {
+      "kcal": "87",
+      "fat": "2.5",
+      "sat": "1.7",
+      "carbs": "4.9",
+      "sugars": "4.9",
+      "fibre": "<0.5",
+      "protein": "11",
+      "salt": "0.9"
+    },
+    "perServing": {
+      "kcal": "26",
+      "fat": "0.8",
+      "sat": "0.5",
+      "carbs": "1.5",
+      "sugars": "1.5",
+      "fibre": "<0.5",
+      "protein": "3.2",
+      "salt": "<0.5"
+    },
+    "ingredients": "Low fat soft cheese, salt, stabiliser (guar gum), acid (citric acid)",
+    "allergens": "Milk (inferred from ingredients)",
+    "prep": [
+      "Spread on crispbread with cherry tomatoes, or add to a high-protein lunch with grilled chicken"
+    ],
+    "storage": "Keep refrigerated. Consume within 1 week of opening.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7708691/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-181358",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-british-whole-milk-568ml-1-pint",
+    "name": "Sainsbury's British Whole Milk 568ml (1 pint)",
+    "category": "Eggs & dairy",
+    "size": "568ml",
+    "price": {
+      "gbp": 0.85,
+      "unit": "£1.50/l",
+      "nectarGbp": null,
+      "asOf": "2026-10-19"
+    },
+    "servingLabel": "200ml",
+    "per100": {
+      "kcal": "66",
+      "fat": "3.7",
+      "sat": "2.4",
+      "carbs": "4.7",
+      "sugars": "4.7",
+      "fibre": "<0.5",
+      "protein": "3.5",
+      "salt": "0.11"
+    },
+    "perServing": {
+      "kcal": "132",
+      "fat": "7.4",
+      "sat": "4.8",
+      "carbs": "9.4",
+      "sugars": "9.4",
+      "fibre": "<0.5",
+      "protein": "7.0",
+      "salt": "0.22"
+    },
+    "ingredients": "Pasteurised homogenised standardised whole milk",
+    "allergens": "Milk",
+    "prep": [],
+    "storage": "Keep refrigerated below 5°C. Once opened consume within 3 days. Keep upright. Freezable within best before; use within 1 month, same day once defrosted. (Values per 100ml.)",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/181358/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-7964030",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/plenish-1l-chilled-dairy-free-organic-oat-drink",
+    "name": "Plenish Chilled Dairy Free Organic Oat Drink 1L",
+    "category": "Eggs & dairy",
+    "size": "1L",
+    "price": {
+      "gbp": 2.5,
+      "unit": "£2.50/l",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": null,
+    "per100": {
+      "kcal": "33",
+      "fat": "<0.5",
+      "sat": "<0.5",
+      "carbs": "6.6",
+      "sugars": "3.8",
+      "fibre": "0.5",
+      "protein": "0.6",
+      "salt": "<0.5"
+    },
+    "perServing": null,
+    "ingredients": "Water, organic gluten free oats (10%), sea salt",
+    "allergens": "Gluten free. Produced in an environment that handles nuts and soya.",
+    "prep": [
+      "Shake well before pouring"
+    ],
+    "storage": "Keep chilled. Once opened refrigerate at 3-8°C and use within 4 days. (Values per 100ml.)",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7964030/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-8096410",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/costa-coffee-intense-dark-roast-instant-100g",
+    "name": "Costa Coffee Intense Dark Roast Instant 100g",
+    "category": "Drinks & coffee",
+    "size": "100g",
+    "price": {
+      "gbp": 7.6,
+      "unit": "£76.00/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": null,
+    "per100": null,
+    "perServing": null,
+    "ingredients": "Instant coffee (90%), roasted and ground coffee (10%)",
+    "allergens": null,
+    "prep": [
+      "1-2 teaspoons per cup, hot not boiling water, add milk and sugar if preferred"
+    ],
+    "storage": "Store in a cool dry place. Best before: see base of can.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8096410/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-8096412",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/costa-coffee-instant-smooth-medium-roast-100g",
+    "name": "Costa Coffee Instant Smooth Medium Roast 100g",
+    "category": "Drinks & coffee",
+    "size": "100g",
+    "price": {
+      "gbp": 7.6,
+      "unit": "£76.00/kg",
+      "nectarGbp": null,
+      "asOf": "2026-10-14"
+    },
+    "servingLabel": null,
+    "per100": null,
+    "perServing": null,
+    "ingredients": "Instant coffee (90%), roasted and ground coffee (10%)",
+    "allergens": null,
+    "prep": [
+      "1-2 teaspoons per cup, hot not boiling water, add milk and sugar if preferred"
+    ],
+    "storage": "Store in a cool dry place. Best before: see base of can.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8096412/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-8237005",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/grind-smooth-barista-blend-craft-instant-coffee-90g",
+    "name": "Grind Smooth Barista Blend Craft Instant Coffee 90g",
+    "category": "Drinks & coffee",
+    "size": "90g",
+    "price": {
+      "gbp": 6.5,
+      "unit": "£72.22/kg",
+      "nectarGbp": null,
+      "asOf": "2026-10-11"
+    },
+    "servingLabel": "1 teaspoon (2.5g)",
+    "per100": null,
+    "perServing": null,
+    "ingredients": "Arabica instant coffee, arabica ground coffee (15%)",
+    "allergens": null,
+    "prep": [
+      "Add 1 teaspoon (2.5g) to 200ml hot or cold water and stir well"
+    ],
+    "storage": "Store in a cool, dry place.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8237005/1/640x640.jpg",
+      "inferred": true
+    }
   }
 ]
