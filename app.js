@@ -61,7 +61,7 @@
   };
   const basisOf = (p) => p.perServing
     ? { n: p.perServing, label: (p.servingLabel || 'Per serving').toLowerCase() }
-    : { n: p.per100, label: 'per 100 g' };
+    : { n: p.per100 || {}, label: 'per 100 g' };
   const priceOf = (p) => (p.price && p.price.gbp != null) ? p.price.gbp : null;
   const imageSrc = (p) => {
     const st = imgStatus[p.id];
@@ -617,8 +617,8 @@
     const checked = p.price && p.price.asOf ? 'Price checked ' + dateText(p.price.asOf) + ' (copy of the store page).' : 'Price check date unknown.';
     const rows = ROWS.map((r) =>
       '<tr><td>' + r[1] + '</td>' +
-      (hasServing ? '<td class="strong">' + fmtRaw(p.perServing[r[0]], r[2]) + '</td>' : '') +
-      '<td>' + fmtRaw(p.per100[r[0]], r[2]) + '</td>' +
+      (hasServing ? '<td class="strong">' + fmtRaw((p.perServing || {})[r[0]], r[2]) + '</td>' : '') +
+      '<td>' + fmtRaw((p.per100 || {})[r[0]], r[2]) + '</td>' +
       '<td class="custom" data-key="' + r[0] + '" data-unit="' + r[2] + '"></td></tr>').join('');
     return '<div class="shead"><div>' +
       '<span class="tag ' + (p.store === 'M&S' ? 'ms' : 'sb') + '" style="align-self:flex-start">' + esc(p.store) + '</span>' +
@@ -643,7 +643,7 @@
     if (!input || !p) return;
     const g = Math.max(0, parseFloat(input.value) || 0);
     root.querySelectorAll('.custom').forEach((td) => {
-      td.textContent = scale(p.per100[td.dataset.key], td.dataset.unit, g);
+      td.textContent = scale((p.per100 || {})[td.dataset.key], td.dataset.unit, g);
     });
   }
   function openSheet(id) {
