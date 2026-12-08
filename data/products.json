@@ -1,138 +1,854 @@
 [
-  {
-    "id": "sbry-7745699",
-    "store": "Sainsbury's",
-    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-80g-watercress",
-    "name": "Watercress",
-    "category": "Veg & salad",
-    "size": "80 g bag, 1 serving",
-    "price": { "gbp": 1.45, "unit": "£18.13/kg", "nectarGbp": null, "asOf": null },
-    "servingLabel": "Per pack (80 g)",
-    "per100": { "kcal": "13", "fat": "<0.5", "sat": "<0.1", "carbs": "<0.5", "sugars": "<0.5", "fibre": "1.5", "protein": "1.9", "salt": "0.09" },
-    "perServing": { "kcal": "11", "fat": "<0.5", "sat": "<0.1", "carbs": "<0.5", "sugars": "<0.5", "fibre": "1.2", "protein": "1.5", "salt": "0.07" },
-    "ingredients": null,
-    "allergens": null,
-    "prep": ["Washed and ready to eat."],
-    "storage": "Keep refrigerated. Once opened, use within 48 hours. A sheet of kitchen paper in the opened bag keeps the leaves from going soggy.",
-    "image": { "remote": "https://assets.sainsburys-groceries.co.uk/gol/7745699/1/640x640.jpg", "inferred": false }
+ {
+  "id": "sbry-7745699",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-80g-watercress",
+  "name": "Watercress",
+  "category": "Veg & salad",
+  "size": "80 g bag, 1 serving",
+  "price": {
+   "gbp": 1.45,
+   "unit": "£18.13/kg",
+   "nectarGbp": null,
+   "asOf": null
   },
-  {
-    "id": "sbry-7738662",
-    "store": "Sainsbury's",
-    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-400g-san-francisco-style-sourdough-bread-taste-the-difference",
-    "name": "San Francisco Style Sourdough Bread, Taste the Difference",
-    "category": "Bread & bakery",
-    "size": "400 g loaf, 5 servings",
-    "price": { "gbp": 2.10, "unit": "£5.25/kg", "nectarGbp": 1.57, "asOf": "2026-10-03" },
-    "servingLabel": "Per 80 g slice",
-    "per100": { "kcal": "237", "fat": "1.4", "sat": "0.5", "carbs": "45.8", "sugars": "1.1", "fibre": "3.0", "protein": "8.7", "salt": "0.97" },
-    "perServing": { "kcal": "189", "fat": "1.1", "sat": "0.4", "carbs": "36.6", "sugars": "0.9", "fibre": "2.4", "protein": "7.0", "salt": "0.78" },
-    "ingredients": "Wheat flour (with calcium carbonate, folic acid, iron, niacin, thiamin), water, rye flour, salt.",
-    "allergens": "Gluten (wheat, rye).",
-    "prep": [],
-    "storage": "Keep in a cool, dry place. Suitable for home freezing; use within 1 month of freezing.",
-    "image": { "remote": "https://assets.sainsburys-groceries.co.uk/gol/7738662/1/640x640.jpg", "inferred": true }
+  "servingLabel": "Per pack (80 g)",
+  "per100": {
+   "kcal": "13",
+   "fat": "<0.5",
+   "sat": "<0.1",
+   "carbs": "<0.5",
+   "sugars": "<0.5",
+   "fibre": "1.5",
+   "protein": "1.9",
+   "salt": "0.09"
   },
-  {
-    "id": "sbry-7781182",
-    "store": "Sainsbury's",
-    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-250g-rosemary-sea-salt-focaccia-bread-taste-the-difference",
-    "name": "Rosemary & Sea Salt Focaccia Bread, Taste the Difference",
-    "category": "Bread & bakery",
-    "size": "250 g, 2 servings",
-    "price": { "gbp": 2.50, "unit": "£10.00/kg", "nectarGbp": null, "asOf": "2026-10-26" },
-    "servingLabel": "Per half focaccia (about 125 g)",
-    "per100": { "kcal": "249", "fat": "4.5", "sat": "0.8", "carbs": "40.4", "sugars": "3.9", "fibre": "3.6", "protein": "9.9", "salt": "0.89" },
-    "perServing": { "kcal": "311", "fat": "5.6", "sat": "1.0", "carbs": "50.5", "sugars": "4.9", "fibre": "4.5", "protein": "12.4", "salt": "1.11" },
-    "ingredients": "Wheat flour (with calcium carbonate, folic acid, iron, niacin, thiamin), water, extra virgin olive oil (6%), rosemary, sea salt, wholemeal wheat flour, yeast.",
-    "allergens": "Wheat (gluten).",
-    "prep": [],
-    "storage": "Suitable for home freezing. Once frozen, use within 1 month.",
-    "image": { "remote": "https://assets.sainsburys-groceries.co.uk/gol/7781182/1/640x640.jpg", "inferred": false }
+  "perServing": {
+   "kcal": "11",
+   "fat": "<0.5",
+   "sat": "<0.1",
+   "carbs": "<0.5",
+   "sugars": "<0.5",
+   "fibre": "1.2",
+   "protein": "1.5",
+   "salt": "0.07"
   },
-  {
-    "id": "sbry-7797628",
-    "store": "Sainsbury's",
-    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-free-range-egg-cress-on-malted-bread-sandwich",
-    "name": "Free Range Egg & Cress on Malted Bread Sandwich",
-    "category": "Sandwiches",
-    "size": "Sandwich, 1 serving (weight not listed)",
-    "price": { "gbp": 1.80, "unit": "£1.80 each", "nectarGbp": null, "asOf": "2026-10-14", "mealDeal": 3.95 },
-    "servingLabel": "Per pack",
-    "per100": { "kcal": "184", "fat": "8.0", "sat": "1.7", "carbs": "16.2", "sugars": "1.4", "fibre": "3.1", "protein": "10.4", "salt": "0.68" },
-    "perServing": { "kcal": "326", "fat": "14.2", "sat": "2.9", "carbs": "28.6", "sugars": "2.4", "fibre": "5.5", "protein": "18.4", "salt": "1.20" },
-    "ingredients": "Malted bread (wheat flour, water, wheat bran, malted wheat and barley flours, wheat gluten, yeast, salt, emulsifiers, rapeseed oil), free range whole egg (38%), mayonnaise (water, rapeseed oil, cornflour, vinegars, free range egg yolk, lemon juice, sugar, salt, mustard seeds), cress (4.5%), salt, ground black pepper. Summarised, so check the pack.",
-    "allergens": null,
-    "prep": ["Ready to eat."],
-    "storage": "Keep refrigerated. Once opened, eat immediately. Do not exceed the use-by date.",
-    "image": { "remote": "https://assets.sainsburys-groceries.co.uk/gol/7797628/1/640x640.jpg", "inferred": true }
-  },
-  {
-    "id": "sbry-7799642",
-    "store": "Sainsbury's",
-    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-smoked-salmon-cream-cheese-on-oatmeal-bread-sandwich",
-    "name": "Smoked Salmon & Cream Cheese on Oatmeal Bread Sandwich",
-    "category": "Sandwiches",
-    "size": "Sandwich, 1 serving (weight not listed)",
-    "price": { "gbp": 3.60, "unit": "£3.60 each", "nectarGbp": null, "asOf": null, "mealDeal": 3.95 },
-    "servingLabel": "Per pack",
-    "per100": { "kcal": "227", "fat": "9.0", "sat": "2.4", "carbs": "23.9", "sugars": "2.4", "fibre": "2.3", "protein": "11.5", "salt": "1.23" },
-    "perServing": { "kcal": "367", "fat": "14.5", "sat": "3.9", "carbs": "38.7", "sugars": "3.8", "fibre": "3.8", "protein": "18.6", "salt": "1.99" },
-    "ingredients": "Oatmeal bread (wheat flour, water, oatmeal, wheat bran, yeast, salt, wheat gluten, emulsifiers, malted barley flour, rapeseed oil, ascorbic acid), smoked salmon (28%), mayonnaise, full fat and reduced fat soft cheese (cows' milk), cornflour, lemon juice, ground black pepper. Summarised, so check the pack.",
-    "allergens": "Wheat, oatmeal, barley, fish, egg, milk, mustard.",
-    "prep": ["Ready to eat."],
-    "storage": "Keep refrigerated. Once opened, eat immediately. Do not exceed the use-by date.",
-    "image": { "remote": "https://assets.sainsburys-groceries.co.uk/gol/7799642/1/640x640.jpg", "inferred": false }
-  },
-  {
-    "id": "sbry-7798851",
-    "store": "Sainsbury's",
-    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-high-protein-chicken-salad-sandwich",
-    "name": "High Protein Chicken Salad Sandwich",
-    "category": "Sandwiches",
-    "size": "Sandwich, 1 serving (weight not listed)",
-    "price": { "gbp": 3.15, "unit": "£3.15 each", "nectarGbp": null, "asOf": "2026-10-27", "mealDeal": 3.95 },
-    "servingLabel": "Per pack",
-    "per100": { "kcal": "166", "fat": "4.0", "sat": "0.6", "carbs": "18.7", "sugars": "1.5", "fibre": "2.6", "protein": "12.6", "salt": "0.53" },
-    "perServing": { "kcal": "398", "fat": "9.6", "sat": "1.4", "carbs": "44.7", "sugars": "3.6", "fibre": "6.2", "protein": "30.1", "salt": "1.27" },
-    "ingredients": "Malted bread (wheat flour, water, wheat bran, malted wheat flakes, wheat gluten, yeast, salt, malted barley flour, emulsifiers, rapeseed oil, flour treatment agent, wheat starch), sliced cooked chicken breast (27%, with rice starch and salt), black pepper mayonnaise (13%, with rapeseed oil, cornflour, vinegars, free range egg yolk, black pepper, lemon juice, sugar, salt, mustard seeds), tomato (7%), cucumber (6%), lettuce (5%).",
-    "allergens": "Wheat (gluten), barley, egg, mustard.",
-    "prep": ["Ready to eat."],
-    "storage": "Keep refrigerated. Once opened, eat immediately. Do not exceed the use-by date.",
-    "image": { "remote": "https://assets.sainsburys-groceries.co.uk/gol/7798851/1/640x640.jpg", "inferred": false }
-  },
-  {
-    "id": "sbry-8270472",
-    "store": "Sainsbury's",
-    "url": "https://www.sainsburys.co.uk/groceries/product/clarence-court-mabel-pearman-s-burford-browns-10-x-medium-free-range-eggs",
-    "name": "Clarence Court Mabel Pearman's Burford Browns, 10 Medium Free Range Eggs",
-    "category": "Eggs & dairy",
-    "size": "10 medium eggs",
-    "price": { "gbp": 5.00, "unit": "£5.00 each", "nectarGbp": null, "asOf": "2026-10-01" },
-    "servingLabel": null,
-    "per100": { "kcal": "131", "fat": "9", "sat": "2.5", "carbs": "<0.1", "sugars": "<0.1", "fibre": "<0.1", "protein": "12.6", "salt": "<0.5" },
-    "perServing": null,
-    "ingredients": null,
-    "allergens": null,
-    "prep": [],
-    "storage": "Keep refrigerated after purchase.",
-    "image": { "remote": "https://assets.sainsburys-groceries.co.uk/gol/8270472/1/640x640.jpg", "inferred": true }
-  },
-  {
-    "id": "sbry-8088507",
-    "store": "Sainsbury's",
-    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-330g-cherry-tomatoes",
-    "name": "Cherry Tomatoes",
-    "category": "Veg & salad",
-    "size": "330 g",
-    "price": { "gbp": 1.00, "unit": "£3.03/kg", "nectarGbp": null, "asOf": "2026-10-21" },
-    "servingLabel": null,
-    "per100": { "kcal": "25", "fat": "<0.5", "sat": "<0.1", "carbs": "3.4", "sugars": "3.4", "fibre": "1.3", "protein": "1.1", "salt": "<0.01" },
-    "perServing": null,
-    "ingredients": "Cherry tomatoes.",
-    "allergens": null,
-    "prep": ["Wash before use.", "Serve at room temperature for the best flavour.", "80 g counts as 1 of your 5 a day."],
-    "storage": "Store in a cool, dry place away from direct sunlight.",
-    "image": { "remote": "https://assets.sainsburys-groceries.co.uk/gol/8088507/1/640x640.jpg", "inferred": false }
+  "ingredients": null,
+  "allergens": null,
+  "prep": [
+   "Washed and ready to eat."
+  ],
+  "storage": "Keep refrigerated. Once opened, use within 48 hours. A sheet of kitchen paper in the opened bag keeps the leaves from going soggy.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/7745699/1/640x640.jpg",
+   "inferred": false
   }
+ },
+ {
+  "id": "sbry-7738662",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-400g-san-francisco-style-sourdough-bread-taste-the-difference",
+  "name": "San Francisco Style Sourdough Bread, Taste the Difference",
+  "category": "Bread & bakery",
+  "size": "400 g loaf, 5 servings",
+  "price": {
+   "gbp": 2.1,
+   "unit": "£5.25/kg",
+   "nectarGbp": 1.57,
+   "asOf": "2026-10-03"
+  },
+  "servingLabel": "Per 80 g slice",
+  "per100": {
+   "kcal": "237",
+   "fat": "1.4",
+   "sat": "0.5",
+   "carbs": "45.8",
+   "sugars": "1.1",
+   "fibre": "3.0",
+   "protein": "8.7",
+   "salt": "0.97"
+  },
+  "perServing": {
+   "kcal": "189",
+   "fat": "1.1",
+   "sat": "0.4",
+   "carbs": "36.6",
+   "sugars": "0.9",
+   "fibre": "2.4",
+   "protein": "7.0",
+   "salt": "0.78"
+  },
+  "ingredients": "Wheat flour (with calcium carbonate, folic acid, iron, niacin, thiamin), water, rye flour, salt.",
+  "allergens": "Gluten (wheat, rye).",
+  "prep": [],
+  "storage": "Keep in a cool, dry place. Suitable for home freezing; use within 1 month of freezing.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/7738662/1/640x640.jpg",
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-7781182",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-250g-rosemary-sea-salt-focaccia-bread-taste-the-difference",
+  "name": "Rosemary & Sea Salt Focaccia Bread, Taste the Difference",
+  "category": "Bread & bakery",
+  "size": "250 g, 2 servings",
+  "price": {
+   "gbp": 2.5,
+   "unit": "£10.00/kg",
+   "nectarGbp": null,
+   "asOf": "2026-10-26"
+  },
+  "servingLabel": "Per half focaccia (about 125 g)",
+  "per100": {
+   "kcal": "249",
+   "fat": "4.5",
+   "sat": "0.8",
+   "carbs": "40.4",
+   "sugars": "3.9",
+   "fibre": "3.6",
+   "protein": "9.9",
+   "salt": "0.89"
+  },
+  "perServing": {
+   "kcal": "311",
+   "fat": "5.6",
+   "sat": "1.0",
+   "carbs": "50.5",
+   "sugars": "4.9",
+   "fibre": "4.5",
+   "protein": "12.4",
+   "salt": "1.11"
+  },
+  "ingredients": "Wheat flour (with calcium carbonate, folic acid, iron, niacin, thiamin), water, extra virgin olive oil (6%), rosemary, sea salt, wholemeal wheat flour, yeast.",
+  "allergens": "Wheat (gluten).",
+  "prep": [],
+  "storage": "Suitable for home freezing. Once frozen, use within 1 month.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/7781182/1/640x640.jpg",
+   "inferred": false
+  }
+ },
+ {
+  "id": "sbry-7797628",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-free-range-egg-cress-on-malted-bread-sandwich",
+  "name": "Free Range Egg & Cress on Malted Bread Sandwich",
+  "category": "Sandwiches",
+  "size": "Sandwich, 1 serving (weight not listed)",
+  "price": {
+   "gbp": 1.8,
+   "unit": "£1.80 each",
+   "nectarGbp": null,
+   "asOf": "2026-10-14",
+   "mealDeal": 3.95
+  },
+  "servingLabel": "Per pack",
+  "per100": {
+   "kcal": "184",
+   "fat": "8.0",
+   "sat": "1.7",
+   "carbs": "16.2",
+   "sugars": "1.4",
+   "fibre": "3.1",
+   "protein": "10.4",
+   "salt": "0.68"
+  },
+  "perServing": {
+   "kcal": "326",
+   "fat": "14.2",
+   "sat": "2.9",
+   "carbs": "28.6",
+   "sugars": "2.4",
+   "fibre": "5.5",
+   "protein": "18.4",
+   "salt": "1.20"
+  },
+  "ingredients": "Malted bread (wheat flour, water, wheat bran, malted wheat and barley flours, wheat gluten, yeast, salt, emulsifiers, rapeseed oil), free range whole egg (38%), mayonnaise (water, rapeseed oil, cornflour, vinegars, free range egg yolk, lemon juice, sugar, salt, mustard seeds), cress (4.5%), salt, ground black pepper. Summarised, so check the pack.",
+  "allergens": null,
+  "prep": [
+   "Ready to eat."
+  ],
+  "storage": "Keep refrigerated. Once opened, eat immediately. Do not exceed the use-by date.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/7797628/1/640x640.jpg",
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-7799642",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-smoked-salmon-cream-cheese-on-oatmeal-bread-sandwich",
+  "name": "Smoked Salmon & Cream Cheese on Oatmeal Bread Sandwich",
+  "category": "Sandwiches",
+  "size": "Sandwich, 1 serving (weight not listed)",
+  "price": {
+   "gbp": 3.6,
+   "unit": "£3.60 each",
+   "nectarGbp": null,
+   "asOf": null,
+   "mealDeal": 3.95
+  },
+  "servingLabel": "Per pack",
+  "per100": {
+   "kcal": "227",
+   "fat": "9.0",
+   "sat": "2.4",
+   "carbs": "23.9",
+   "sugars": "2.4",
+   "fibre": "2.3",
+   "protein": "11.5",
+   "salt": "1.23"
+  },
+  "perServing": {
+   "kcal": "367",
+   "fat": "14.5",
+   "sat": "3.9",
+   "carbs": "38.7",
+   "sugars": "3.8",
+   "fibre": "3.8",
+   "protein": "18.6",
+   "salt": "1.99"
+  },
+  "ingredients": "Oatmeal bread (wheat flour, water, oatmeal, wheat bran, yeast, salt, wheat gluten, emulsifiers, malted barley flour, rapeseed oil, ascorbic acid), smoked salmon (28%), mayonnaise, full fat and reduced fat soft cheese (cows' milk), cornflour, lemon juice, ground black pepper. Summarised, so check the pack.",
+  "allergens": "Wheat, oatmeal, barley, fish, egg, milk, mustard.",
+  "prep": [
+   "Ready to eat."
+  ],
+  "storage": "Keep refrigerated. Once opened, eat immediately. Do not exceed the use-by date.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/7799642/1/640x640.jpg",
+   "inferred": false
+  }
+ },
+ {
+  "id": "sbry-7798851",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-high-protein-chicken-salad-sandwich",
+  "name": "High Protein Chicken Salad Sandwich",
+  "category": "Sandwiches",
+  "size": "Sandwich, 1 serving (weight not listed)",
+  "price": {
+   "gbp": 3.15,
+   "unit": "£3.15 each",
+   "nectarGbp": null,
+   "asOf": "2026-10-27",
+   "mealDeal": 3.95
+  },
+  "servingLabel": "Per pack",
+  "per100": {
+   "kcal": "166",
+   "fat": "4.0",
+   "sat": "0.6",
+   "carbs": "18.7",
+   "sugars": "1.5",
+   "fibre": "2.6",
+   "protein": "12.6",
+   "salt": "0.53"
+  },
+  "perServing": {
+   "kcal": "398",
+   "fat": "9.6",
+   "sat": "1.4",
+   "carbs": "44.7",
+   "sugars": "3.6",
+   "fibre": "6.2",
+   "protein": "30.1",
+   "salt": "1.27"
+  },
+  "ingredients": "Malted bread (wheat flour, water, wheat bran, malted wheat flakes, wheat gluten, yeast, salt, malted barley flour, emulsifiers, rapeseed oil, flour treatment agent, wheat starch), sliced cooked chicken breast (27%, with rice starch and salt), black pepper mayonnaise (13%, with rapeseed oil, cornflour, vinegars, free range egg yolk, black pepper, lemon juice, sugar, salt, mustard seeds), tomato (7%), cucumber (6%), lettuce (5%).",
+  "allergens": "Wheat (gluten), barley, egg, mustard.",
+  "prep": [
+   "Ready to eat."
+  ],
+  "storage": "Keep refrigerated. Once opened, eat immediately. Do not exceed the use-by date.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/7798851/1/640x640.jpg",
+   "inferred": false
+  }
+ },
+ {
+  "id": "sbry-8270472",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/clarence-court-mabel-pearman-s-burford-browns-10-x-medium-free-range-eggs",
+  "name": "Clarence Court Mabel Pearman's Burford Browns, 10 Medium Free Range Eggs",
+  "category": "Eggs & dairy",
+  "size": "10 medium eggs",
+  "price": {
+   "gbp": 5.0,
+   "unit": "£5.00 each",
+   "nectarGbp": null,
+   "asOf": "2026-10-01"
+  },
+  "servingLabel": null,
+  "per100": {
+   "kcal": "131",
+   "fat": "9",
+   "sat": "2.5",
+   "carbs": "<0.1",
+   "sugars": "<0.1",
+   "fibre": "<0.1",
+   "protein": "12.6",
+   "salt": "<0.5"
+  },
+  "perServing": null,
+  "ingredients": null,
+  "allergens": null,
+  "prep": [],
+  "storage": "Keep refrigerated after purchase.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/8270472/1/640x640.jpg",
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-8088507",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-330g-cherry-tomatoes",
+  "name": "Cherry Tomatoes",
+  "category": "Veg & salad",
+  "size": "330 g",
+  "price": {
+   "gbp": 1.0,
+   "unit": "£3.03/kg",
+   "nectarGbp": null,
+   "asOf": "2026-10-21"
+  },
+  "servingLabel": null,
+  "per100": {
+   "kcal": "25",
+   "fat": "<0.5",
+   "sat": "<0.1",
+   "carbs": "3.4",
+   "sugars": "3.4",
+   "fibre": "1.3",
+   "protein": "1.1",
+   "salt": "<0.01"
+  },
+  "perServing": null,
+  "ingredients": "Cherry tomatoes.",
+  "allergens": null,
+  "prep": [
+   "Wash before use.",
+   "Serve at room temperature for the best flavour.",
+   "80 g counts as 1 of your 5 a day."
+  ],
+  "storage": "Store in a cool, dry place away from direct sunlight.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/8088507/1/640x640.jpg",
+   "inferred": false
+  }
+ },
+ {
+  "id": "sbry-7875181",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-320g-british-fresh-chicken-breast-mini-fillets",
+  "name": "Sainsbury's 320g British Fresh Chicken Breast Mini Fillets",
+  "category": "Meat & fish",
+  "size": "320 g, serves 2",
+  "price": {
+   "gbp": 3.25,
+   "unit": "£10.16/kg",
+   "nectarGbp": null,
+   "asOf": "2026-12-08"
+  },
+  "servingLabel": "Per 100 g (cooked)",
+  "per100": {
+   "kcal": "142",
+   "fat": "2.2",
+   "sat": "0.4",
+   "carbs": "<0.5",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "30.6",
+   "salt": "0.12"
+  },
+  "perServing": null,
+  "ingredients": "Fresh skinless and boneless British chicken breast mini fillets. Full ingredients not on the page.",
+  "allergens": null,
+  "prep": [
+   "Oven: from chilled, brush with oil, 190°C / fan 170°C / gas 5, middle shelf, 15 min.",
+   "Pan fry: medium heat with 15 ml oil, about 10 min, turning now and then.",
+   "Check it is piping hot."
+  ],
+  "storage": "Keep refrigerated until the use-by date. Once opened, use within 24 hours. Can be frozen; use within 1 month.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/7875181/1/640x640.jpg",
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-8208640",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/peter-s-yard-original-sourdough-crispbread-125g",
+  "name": "Peter's Yard Original Sourdough Crispbread 125g",
+  "category": "Snacks & crackers",
+  "size": "125 g",
+  "price": {
+   "gbp": 2.5,
+   "unit": "£20.00/kg",
+   "nectarGbp": 1.85,
+   "asOf": "2026-10-24"
+  },
+  "servingLabel": "Per crispbread",
+  "per100": {
+   "kcal": "367",
+   "fat": "2.8",
+   "sat": "1.2",
+   "carbs": "69",
+   "sugars": "4",
+   "fibre": "8.1",
+   "protein": "13",
+   "salt": "1.6"
+  },
+  "perServing": {
+   "kcal": "31",
+   "fat": "<0.5",
+   "sat": "<0.5",
+   "carbs": "5.8",
+   "sugars": "<0.5",
+   "fibre": "0.7",
+   "protein": "1.1",
+   "salt": "<0.5"
+  },
+  "ingredients": "Milk, rye flour, wheat flour (wheat flour, calcium, niacin, iron, folic acid, thiamin), sourdough 12% (rye flour, water), wholemeal wheat flour, honey, salt.",
+  "allergens": "Milk, gluten (wheat, rye). Made in a bakery that handles nuts.",
+  "prep": [],
+  "storage": "Store in a cool, dry place.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/8208640/1/640x640.jpg",
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-2219127",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/ryvita-crispbread-sesame-crackers-250g",
+  "name": "Ryvita Crispbread Sesame Crackers 250g",
+  "category": "Snacks & crackers",
+  "size": "250 g, about 23 slices",
+  "price": {
+   "gbp": 1.6,
+   "unit": "£6.40/kg",
+   "nectarGbp": 1.4,
+   "asOf": "2026-10-18"
+  },
+  "servingLabel": "Per 10.5 g slice",
+  "per100": {
+   "kcal": "383",
+   "fat": "6.9",
+   "sat": "1.1",
+   "carbs": "57.5",
+   "sugars": "3.2",
+   "fibre": "18.5",
+   "protein": "13.4",
+   "salt": "0.7"
+  },
+  "perServing": {
+   "kcal": "40",
+   "fat": "0.7",
+   "sat": "<0.5",
+   "carbs": "6",
+   "sugars": "<0.5",
+   "fibre": "1.9",
+   "protein": "1.4",
+   "salt": "<0.5"
+  },
+  "ingredients": "Wholegrain rye flour, rye bran, sesame seeds (11%), salt. Made with 81 g wholegrain rye flour per 100 g.",
+  "allergens": "Sesame. May also contain other gluten sources.",
+  "prep": [],
+  "storage": "Store in a cool, dry place. After opening, keep in an airtight container.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/2219127/1/640x640.jpg",
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-8058465",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-chargrilled-cooked-british-chicken-breast-mini-fillets-170g",
+  "name": "Sainsbury's Chargrilled Cooked British Chicken Breast Mini Fillets 170g",
+  "category": "Meat & fish",
+  "size": "170 g, serves 2",
+  "price": {
+   "gbp": 3.25,
+   "unit": "£19.12/kg",
+   "nectarGbp": null,
+   "asOf": "2026-12-08"
+  },
+  "servingLabel": "Per ½ pack",
+  "per100": {
+   "kcal": "121",
+   "fat": "1.1",
+   "sat": "0.3",
+   "carbs": "<0.5",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "27.4",
+   "salt": "0.48"
+  },
+  "perServing": {
+   "kcal": "102",
+   "fat": "0.9",
+   "sat": "0.3",
+   "carbs": "<0.5",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "23.3",
+   "salt": "0.41"
+  },
+  "ingredients": "British chicken breast, salt. Stabilisers: potassium triphosphate, sodium triphosphate.",
+  "allergens": null,
+  "prep": [
+   "Ready cooked. Eat cold, or microwave from chilled: 2 min (800 W) or 1 min 30 (900 W), stand 1 min, check it is piping hot."
+  ],
+  "storage": "Keep refrigerated. Once opened, use within 24 hours. Can be frozen; use within 1 month.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/8058465/1/640x640.jpg",
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-8060809",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-roast-british-cooked-breast-chicken-slices-180g",
+  "name": "Sainsbury's Roast British Cooked Breast Chicken Slices 180g",
+  "category": "Meat & fish",
+  "size": "180 g, serves 2",
+  "price": {
+   "gbp": 3.75,
+   "unit": "£20.83/kg",
+   "nectarGbp": 2.75,
+   "asOf": "2026-12-08"
+  },
+  "servingLabel": "Per ½ pack",
+  "per100": {
+   "kcal": "118",
+   "fat": "1.8",
+   "sat": "0.5",
+   "carbs": "5.1",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "20.4",
+   "salt": "0.48"
+  },
+  "perServing": {
+   "kcal": "106",
+   "fat": "1.6",
+   "sat": "0.5",
+   "carbs": "4.6",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "18.4",
+   "salt": "0.43"
+  },
+  "ingredients": "British chicken breast fillet, salt, cornflour, brown sugar, dextrose. Stabilisers: potassium triphosphate, sodium triphosphate.",
+  "allergens": null,
+  "prep": [
+   "Ready cooked, best served cold."
+  ],
+  "storage": "Keep refrigerated. Once opened, use within 24 hours. Can be frozen; use within 1 month.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/8060809/1/640x640.jpg",
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-8-roast-chicken-slices",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-8-british-roast-chicken-breast-slices-135g",
+  "name": "Sainsbury's 8 British Roast Chicken Breast Slices 135g",
+  "category": "Meat & fish",
+  "size": "135 g, 8 slices, serves 4",
+  "price": {
+   "gbp": 2.25,
+   "unit": "£16.67/kg",
+   "nectarGbp": null,
+   "asOf": "2026-12-08"
+  },
+  "servingLabel": "Per 2 slices",
+  "per100": {
+   "kcal": "112",
+   "fat": "1.3",
+   "sat": "0.4",
+   "carbs": "<0.5",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "25.1",
+   "salt": "1.04"
+  },
+  "perServing": {
+   "kcal": "38",
+   "fat": "<0.5",
+   "sat": "0.1",
+   "carbs": "<0.5",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "8.5",
+   "salt": "0.35"
+  },
+  "ingredients": "Chicken (99%), salt. Stabiliser: triphosphates. Caramelised sugar syrup.",
+  "allergens": "Not suitable for people with an egg allergy (manufacturing methods).",
+  "prep": [
+   "Ready cooked."
+  ],
+  "storage": "Keep refrigerated. Once opened, use within 2 days.",
+  "image": {
+   "remote": null,
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-8232748",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-roast-turkey-breast-slices-x6-120g",
+  "name": "Sainsbury's Roast Turkey Breast Slices x6 120g",
+  "category": "Meat & fish",
+  "size": "120 g, 6 slices",
+  "price": {
+   "gbp": 2.75,
+   "unit": "£22.92/kg",
+   "nectarGbp": null,
+   "asOf": "2026-12-08"
+  },
+  "servingLabel": "2 slices",
+  "per100": {
+   "kcal": "99",
+   "fat": "0.6",
+   "sat": "0.3",
+   "carbs": "0.5",
+   "sugars": "0.5",
+   "fibre": "<0.5",
+   "protein": "23.0",
+   "salt": "1.35"
+  },
+  "perServing": {
+   "kcal": "40",
+   "fat": "<0.5",
+   "sat": "0.1",
+   "carbs": "<0.5",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "9.2",
+   "salt": "0.54"
+  },
+  "ingredients": "Turkey (97%), Pea Starch, Salt, Stabiliser: Triphosphates; Caramelised Sugar Syrup, Preservative: Sodium Nitrite.",
+  "allergens": null,
+  "prep": [
+   "Ready to eat, no cooking needed."
+  ],
+  "storage": "Keep refrigerated. Once opened, use within 2 days and do not exceed the use by date.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/8232748/1/640x640.jpg",
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-1079081",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-british-wafer-thin-cooked-chicken-slices-400g",
+  "name": "Sainsbury's British Wafer Thin Cooked Chicken Slices 400g",
+  "category": "Meat & fish",
+  "size": "400 g, 18 servings",
+  "price": {
+   "gbp": 2.75,
+   "unit": "£6.88/kg",
+   "nectarGbp": null,
+   "asOf": "2026-12-08"
+  },
+  "servingLabel": "3 slices",
+  "per100": {
+   "kcal": "121",
+   "fat": "4.1",
+   "sat": "1.2",
+   "carbs": "1.7",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "19.2",
+   "salt": "1.23"
+  },
+  "perServing": {
+   "kcal": "27",
+   "fat": "0.9",
+   "sat": "0.3",
+   "carbs": "<0.5",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "4.3",
+   "salt": "0.27"
+  },
+  "ingredients": "Chicken (84%), Water, Potato Starch, Salt, Stabiliser: Triphosphates; Dextrose.",
+  "allergens": "Not suitable for customers with an allergy to egg due to manufacturing methods.",
+  "prep": [
+   "Ready to eat, no cooking needed."
+  ],
+  "storage": "Keep refrigerated. Once opened, use within 2 days and do not exceed the use by date.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/1079081/1/640x640.jpg",
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-8037552",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-british-butter-roast-chicken-150g",
+  "name": "Sainsbury's British Butter Roast Chicken 150g",
+  "category": "Meat & fish",
+  "size": "150 g, serves 5",
+  "price": {
+   "gbp": 3.0,
+   "unit": "£20.00/kg",
+   "nectarGbp": null,
+   "asOf": "2026-12-08"
+  },
+  "servingLabel": "1 slice",
+  "per100": {
+   "kcal": "107",
+   "fat": "1.5",
+   "sat": "0.5",
+   "carbs": "<0.5",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "23.1",
+   "salt": "0.96"
+  },
+  "perServing": {
+   "kcal": "32",
+   "fat": "<0.5",
+   "sat": "0.2",
+   "carbs": "<0.5",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "6.9",
+   "salt": "0.29"
+  },
+  "ingredients": "British Chicken Breast, Salted Butter (Butter (Cows' Milk), Salt), Salt, Brown Sugar, Stabiliser: Triphosphates",
+  "allergens": "Milk",
+  "prep": [
+   "Ready to eat, no cooking needed."
+  ],
+  "storage": "Keep refrigerated. Once opened, use within 2 days and do not exceed the use by date.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/8037552/1/640x640.jpg",
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-7916565",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/gol-ui/product/sainsburys-british-wafer-thin-cooked-chicken-slices-150g",
+  "name": "Sainsbury's British Wafer Thin Cooked Chicken Slices 150g",
+  "category": "Meat & fish",
+  "size": "150 g, 7 servings",
+  "price": {
+   "gbp": 2.0,
+   "unit": "£13.33/kg",
+   "nectarGbp": null,
+   "asOf": "2026-12-08"
+  },
+  "servingLabel": "3 slices",
+  "per100": {
+   "kcal": "121",
+   "fat": "4.1",
+   "sat": "1.2",
+   "carbs": "1.7",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "19.2",
+   "salt": "1.23"
+  },
+  "perServing": {
+   "kcal": "26",
+   "fat": "0.9",
+   "sat": "0.3",
+   "carbs": "<0.5",
+   "sugars": "<0.5",
+   "fibre": "<0.5",
+   "protein": "4.1",
+   "salt": "0.26"
+  },
+  "ingredients": "Chicken (84%), Water, Potato Starch, Salt, Stabiliser: Triphosphates; Dextrose.",
+  "allergens": "Not suitable for customers with an allergy to egg due to manufacturing methods.",
+  "prep": [
+   "Ready to eat, no cooking needed."
+  ],
+  "storage": "Keep refrigerated. Once opened, use within 2 days and do not exceed the use by date.",
+  "image": {
+   "remote": "https://assets.sainsburys-groceries.co.uk/gol/7916565/1/640x640.jpg",
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-sbry-ham-cheddar-malted",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/gol-ui/product/dairy-eggs-chilled-special-offers/sainsburys-oakwood-smoked-ham---cheddar-sandwich",
+  "name": "Sainsbury's Smoked Ham & Cheddar on Malted Bread Sandwich",
+  "category": "Sandwiches",
+  "size": "1 sandwich",
+  "price": {
+   "gbp": 3.1,
+   "unit": "£3.10/ea",
+   "nectarGbp": null,
+   "asOf": "2026-12-08"
+  },
+  "servingLabel": "Per pack",
+  "per100": null,
+  "perServing": {
+   "kcal": "422",
+   "fat": "17.6",
+   "sat": "7.1",
+   "carbs": null,
+   "sugars": "3.2",
+   "fibre": null,
+   "protein": null,
+   "salt": "1.94"
+  },
+  "ingredients": "Oak smoked formed ham with added water, medium mature Cheddar cheese and mayonnaise on malted bread.",
+  "allergens": null,
+  "prep": [
+   "Ready to eat."
+  ],
+  "storage": "Keep refrigerated. Once opened, consume immediately. Do not exceed the use by date.",
+  "image": {
+   "remote": null,
+   "inferred": true
+  }
+ },
+ {
+  "id": "sbry-sbry-tuna-sweetcorn-malted",
+  "store": "Sainsbury's",
+  "url": "https://www.sainsburys.co.uk/gol-ui/product/sainsburys-tuna-sweetcorn-on-malted-bread-sandwich",
+  "name": "Sainsbury's Tuna & Sweetcorn on Malted Bread Sandwich",
+  "category": "Sandwiches",
+  "size": "1 sandwich",
+  "price": {
+   "gbp": 2.3,
+   "unit": "£2.30/ea",
+   "nectarGbp": null,
+   "asOf": "2026-12-08"
+  },
+  "servingLabel": "Per pack",
+  "per100": null,
+  "perServing": {
+   "kcal": "331",
+   "fat": "7.4",
+   "sat": "1.0",
+   "carbs": null,
+   "sugars": "5.1",
+   "fibre": null,
+   "protein": null,
+   "salt": "1.06"
+  },
+  "ingredients": "Tuna and sweetcorn with mayonnaise on malted bread.",
+  "allergens": "Wheat, fish, egg (check pack)",
+  "prep": [
+   "Ready to eat."
+  ],
+  "storage": "Keep refrigerated. Once opened, consume immediately. Do not exceed the use by date.",
+  "image": {
+   "remote": null,
+   "inferred": true
+  }
+ }
 ]
