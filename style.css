@@ -122,7 +122,8 @@ th.cust input{width:54px;box-sizing:border-box;height:34px;text-align:right;font
   .huf{font-size:11px;flex-basis:100%}
   .macros{padding-top:6px;gap:4px}
   .kcal b{font-size:12px}
-  .kcal small{display:none}
+  .kcal{flex-wrap:nowrap;column-gap:4px;min-width:0}
+  .kcal small{display:block;font-size:8.5px;line-height:1.1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .mrow{display:grid;grid-template-columns:1fr 1fr;gap:3px 4px;font-size:10px}
   .m svg{width:13px;height:13px}
 }
