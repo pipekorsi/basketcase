@@ -1,0 +1,12 @@
+# basketcase product list. One product page URL per line.
+# Lines starting with # are ignored. Paste new links at the bottom.
+
+# Sainsbury's
+https://www.sainsburys.co.uk/groceries/product/sainsburys-80g-watercress
+https://www.sainsburys.co.uk/groceries/product/sainsburys-400g-san-francisco-style-sourdough-bread-taste-the-difference
+https://www.sainsburys.co.uk/groceries/product/sainsburys-250g-rosemary-sea-salt-focaccia-bread-taste-the-difference
+https://www.sainsburys.co.uk/groceries/product/sainsburys-free-range-egg-cress-on-malted-bread-sandwich
+https://www.sainsburys.co.uk/groceries/product/sainsburys-smoked-salmon-cream-cheese-on-oatmeal-bread-sandwich
+https://www.sainsburys.co.uk/groceries/product/sainsburys-high-protein-chicken-salad-sandwich
+https://www.sainsburys.co.uk/groceries/product/clarence-court-mabel-pearman-s-burford-browns-10-x-medium-free-range-eggs
+https://www.sainsburys.co.uk/groceries/product/sainsburys-330g-cherry-tomatoes
