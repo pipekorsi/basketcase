@@ -25,3 +25,7 @@ Paste the product link into the chat with Claude. It reads the page, adds the en
 ## Notes
 
 Prices come from copies of store pages, so each product shows when its price was last checked. Always check the pack for allergens.
+
+## Saving the meal plan online
+
+The plan (meal titles, subtitles, which products sit where) is saved on each device and, when you sign in, in Firebase (Firestore document `plans/main`). `firebase-sync.js` holds the web config (it is not secret). The access rules in `firestore.rules` must be pasted into the Firebase console (Firestore, Rules): anyone can read the plan, only the listed emails can write. Accounts are created by hand in Firebase (Authentication, Users).

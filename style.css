@@ -134,3 +134,5 @@ th.cust input{width:54px;box-sizing:border-box;height:34px;text-align:right;font
 }
 th.cust input{-moz-appearance:textfield;appearance:textfield}
 th.cust input::-webkit-outer-spin-button,th.cust input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.acctrow{align-items:center;gap:10px}
+.acct{flex:1 1 140px;min-width:0;overflow-wrap:anywhere}

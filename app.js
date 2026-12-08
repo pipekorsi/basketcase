@@ -119,7 +119,115 @@
   function savePlan() {
     try { localStorage.setItem(PLAN_KEY, JSON.stringify({ titles: plan.titles })); }
     catch (e) { toast('Could not save the plan on this device.'); }
+    setMeta({ updatedAt: Date.now(), dirty: true });
+    scheduleSync();
   }
+
+  // ---------- saving the plan online (see firebase-sync.js) ----------
+  const META_KEY = 'basketcase:plan:meta';
+  let sync = null;
+  let loaded = false;
+  let syncMsg = '';
+  let pushTimer = null;
+  const getMeta = () => { try { return JSON.parse(localStorage.getItem(META_KEY) || 'null'); } catch (e) { return null; } };
+  const setMeta = (m) => { try { localStorage.setItem(META_KEY, JSON.stringify(m)); } catch (e) { /* ignore */ } };
+  function scheduleSync() {
+    clearTimeout(pushTimer);
+    if (!sync || !sync.user) { syncMsg = ''; return; }
+    syncMsg = 'Saving…';
+    pushTimer = setTimeout(pushPlan, 800);
+  }
+  async function pushPlan() {
+    if (!sync || !sync.user) return;
+    const m = getMeta() || { updatedAt: Date.now() };
+    try {
+      await sync.save(JSON.stringify({ titles: plan.titles }), m.updatedAt);
+      setMeta({ updatedAt: m.updatedAt, dirty: false });
+      syncMsg = 'Saved online';
+    } catch (e) {
+      syncMsg = 'Could not save online. Will retry.';
+    }
+    refreshAccount();
+  }
+  async function pullPlan() {
+    if (!sync || dragging || root.firstChild) return;
+    let r;
+    try { r = await sync.load(); } catch (e) { syncMsg = 'Offline: using the plan on this device.'; refreshAccount(); return; }
+    const m = getMeta();
+    const hasLocal = plan.titles.length > 0;
+    if (!r) { if (sync.user && hasLocal) await pushPlan(); return; }
+    let remote = null;
+    try { remote = normalizePlan(JSON.parse(r.json)); } catch (e) { remote = null; }
+    if (!remote) return;
+    const useRemote = () => {
+      plan = remote;
+      try { localStorage.setItem(PLAN_KEY, JSON.stringify({ titles: plan.titles })); } catch (e) { /* ignore */ }
+      setMeta({ updatedAt: r.updatedAt, dirty: false });
+      syncMsg = sync.user ? 'Saved online' : '';
+      render();
+    };
+    if (!m) {
+      // First time on this device: don't silently overwrite either side.
+      if (!hasLocal) { useRemote(); return; }
+      if (!sync.user) return;
+      const c = await choose('This device has its own plan', [
+        { label: 'Use the plan saved online', value: 'remote' },
+        { label: 'Replace the online plan with this device\'s plan', value: 'local', danger: true }]);
+      if (c === 'remote') useRemote();
+      else if (c === 'local') { setMeta({ updatedAt: Date.now(), dirty: true }); await pushPlan(); }
+      return;
+    }
+    if (m.dirty) { if (sync.user) await pushPlan(); return; }
+    if (r.updatedAt > (m.updatedAt || 0)) useRemote();
+    else if (sync.user) { syncMsg = 'Saved online'; refreshAccount(); }
+  }
+  function accountHtml() {
+    if (!sync) return '';
+    return sync.user
+      ? '<button class="chip" data-account>Sign out</button><span class="small acct" id="acct">' + esc(sync.user.email) + (syncMsg ? ' · ' + esc(syncMsg) : '') + '</span>'
+      : '<button class="chip" data-account>Sign in to save online</button><span class="small acct" id="acct">' + esc(syncMsg || 'Saved on this device only.') + '</span>';
+  }
+  function refreshAccount() {
+    const el = document.getElementById('acct');
+    if (el && sync) el.textContent = (sync.user ? sync.user.email + (syncMsg ? ' · ' + syncMsg : '') : (syncMsg || 'Saved on this device only.'));
+  }
+  function openLogin() {
+    openModal('<form data-login><div class="shead"><h2>Sign in</h2><button type="button" class="closebtn" data-close aria-label="Close">' + CLOSE + '</button></div>' +
+      '<label class="field"><span class="small">Email</span><input id="lemail" type="email" autocomplete="username" autocapitalize="none" required></label>' +
+      '<label class="field"><span class="small">Password</span><input id="lpass" type="password" autocomplete="current-password" required></label>' +
+      '<p class="small" id="loginerr" role="alert"></p>' +
+      '<div class="row"><button type="button" class="opt" data-close>Cancel</button><button type="submit" class="opt primary" id="loginbtn">Sign in</button></div></form>', 'Sign in');
+    const i = document.getElementById('lemail');
+    if (i) i.focus();
+  }
+  async function doLogin() {
+    const em = document.getElementById('lemail').value.trim();
+    const pw = document.getElementById('lpass').value;
+    const err = document.getElementById('loginerr');
+    const btn = document.getElementById('loginbtn');
+    btn.disabled = true; err.textContent = '';
+    try {
+      await sync.signIn(em, pw);
+      closeSheet(null);
+      toast('Signed in.');
+      render();
+      pullPlan();
+    } catch (e) {
+      const c = e && e.code || '';
+      err.textContent = /invalid|wrong|user-not-found/.test(c) ? 'Wrong email or password.'
+        : /network/.test(c) ? 'No connection. Try again.' : /too-many/.test(c) ? 'Too many tries. Wait a bit and try again.' : 'Could not sign in.';
+      btn.disabled = false;
+    }
+  }
+  function onSyncEvent() {
+    sync = window.BasketSync || null;
+    if (!sync || !loaded) return;
+    if (!sync.user) syncMsg = '';
+    if (!dragging && !root.firstChild) render();
+    pullPlan();
+  }
+  window.addEventListener('basketsync', onSyncEvent);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) pullPlan(); });
   function loadUi() {
     try {
       const u = JSON.parse(localStorage.getItem(UI_KEY) || '{}');
@@ -293,7 +401,8 @@
       '<p class="note">Easy things to cook from the shelves. Forint amounts are rough, at about ' + esc(config.gbpHuf) + ' Ft per £1. Prices come from store pages and may be out of date. Always check the pack for allergens.' +
       (config.updated ? ' List updated ' + esc(dateText(config.updated)) + '.' : '') + '</p>' +
       (state.view === 'meals' ? '<div class="backup"><button class="chip" data-export>Export plan</button><button class="chip" data-import>Import plan</button>' +
-        '<input id="importfile" type="file" accept=".json,application/json" hidden></div>' : '');
+        '<input id="importfile" type="file" accept=".json,application/json" hidden></div>' : '') +
+      (sync ? '<div class="backup acctrow">' + accountHtml() + '</div>' : '');
     const tray = app.querySelector('.tray');
     if (tray) tray.addEventListener('toggle', () => { state.trayOpen = tray.open; });
     if (state.view === 'meals') initSortables();
@@ -533,7 +642,7 @@
   // ---------- events ----------
   app.addEventListener('click', (e) => {
     if (dragging) return;
-    const t = e.target.closest('[data-view],[data-store],[data-sort],[data-open],[data-menu],[data-tmenu],[data-smenu],[data-addtitle],[data-export],[data-import]');
+    const t = e.target.closest('[data-view],[data-store],[data-sort],[data-open],[data-menu],[data-tmenu],[data-smenu],[data-addtitle],[data-export],[data-import],[data-account]');
     if (!t) return;
     if (t.hasAttribute('data-view')) { state.view = t.dataset.view; saveUi(); render(); }
     else if (t.hasAttribute('data-store')) { state.store = t.dataset.store; render(); }
@@ -543,6 +652,9 @@
     else if (t.hasAttribute('data-tmenu')) { titleMenu(t.dataset.tmenu); }
     else if (t.hasAttribute('data-smenu')) { subMenu(t.dataset.smenu); }
     else if (t.hasAttribute('data-addtitle')) { addTitle(); }
+    else if (t.hasAttribute('data-account')) {
+      if (sync && sync.user) { sync.signOut().then(() => { syncMsg = ''; toast('Signed out.'); }).catch(() => {}); } else if (sync) { openLogin(); }
+    }
     else if (t.hasAttribute('data-export')) { exportPlan(); }
     else if (t.hasAttribute('data-import')) { const f = document.getElementById('importfile'); if (f) f.click(); }
   });
@@ -559,6 +671,7 @@
   });
   root.addEventListener('submit', (e) => {
     e.preventDefault();
+    if (e.target.hasAttribute && e.target.hasAttribute('data-login')) { doLogin(); return; }
     const i = document.getElementById('textin');
     const v = i ? i.value.trim().slice(0, 80) : '';
     closeSheet(v || null);
@@ -591,7 +704,10 @@
     imgStatus = st || {};
     loadUi();
     plan = loadPlan();
+    sync = window.BasketSync || null;
+    loaded = true;
     render();
+    if (sync) pullPlan();
   });
 
   if ('serviceWorker' in navigator) {
