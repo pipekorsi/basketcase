@@ -20,6 +20,7 @@
   const PLATE = '<svg width="68" height="68" viewBox="0 0 72 72" aria-hidden="true"><ellipse cx="36" cy="46" rx="30" ry="12" fill="var(--plate)" opacity=".55"/><path d="M8 40a28 22 0 0 0 56 0z" fill="var(--plate)"/><circle cx="26" cy="30" r="5" fill="var(--plate)" opacity=".7"/><circle cx="40" cy="26" r="6" fill="var(--plate)" opacity=".7"/></svg>';
   const CYCLE = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-4M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14 4M20 20v-4h-4"/></svg>';
   const CLOSE = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>';
+  const TICK = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>';
   const DOTS = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>';
 
   // ---------- state ----------
@@ -344,7 +345,9 @@
   function card(p, zone) {
     const b = basisOf(p);
     const price = priceOf(p);
-    return '<div class="card" data-id="' + esc(p.id) + '">' +
+    const sk = (zone || '') + '|' + p.id;
+    return '<div class="card" data-id="' + esc(p.id) + '" data-zone="' + esc(zone || '') + '">' +
+      '<button class="cardsel" data-sel="' + esc(sk) + '" aria-pressed="false" aria-label="Select ' + esc(p.name) + '"><span>' + TICK + '</span></button>' +
       '<button class="cardmain" data-open="' + esc(p.id) + '">' +
       '<div class="photo">' + PLATE + imgTag(p) + '</div>' +
       '<div class="cbody">' +
@@ -426,6 +429,7 @@
     const tray = app.querySelector('.tray');
     if (tray) tray.addEventListener('toggle', () => { state.trayOpen = tray.open; });
     if (state.view === 'meals') initSortables();
+    applySel();
   }
 
   // ---------- drag and drop ----------
@@ -445,7 +449,7 @@
         touchStartThreshold: 6,
         forceFallback: true,
         fallbackOnBody: true,
-        filter: '.cardmenu',
+        filter: '.cardmenu,.cardsel',
         preventOnFilter: false,
         ghostClass: 'ghost',
         onStart: () => { dragging = true; },
@@ -516,6 +520,59 @@
       const i = document.getElementById('textin');
       if (i) { i.focus(); i.select(); }
     });
+  }
+
+  // ---------- selecting several cards ----------
+  const selected = new Map();
+  function selBar() {
+    let b = document.getElementById('selbar');
+    if (!b) {
+      b = document.createElement('div');
+      b.id = 'selbar';
+      b.hidden = true;
+      b.innerHTML = '<span class="selcount" id="selcount"></span>' +
+        '<button class="opt primary" data-bulk="move">Move to…</button>' +
+        '<button class="opt" data-bulk="copy">Add to…</button>' +
+        '<button class="opt" data-bulk="clear">Clear</button>';
+      document.body.appendChild(b);
+      b.addEventListener('click', (e) => {
+        const t = e.target.closest('[data-bulk]');
+        if (t) bulk(t.dataset.bulk);
+      });
+    }
+    return b;
+  }
+  function applySel() {
+    const live = new Set(shown().map((p) => p.id));
+    Array.from(selected.keys()).forEach((k) => { if (!live.has(selected.get(k).id)) selected.delete(k); });
+    app.querySelectorAll('.cardsel').forEach((b) => {
+      const on = selected.has(b.dataset.sel);
+      b.setAttribute('aria-pressed', on);
+      b.closest('.card').classList.toggle('sel', on);
+    });
+    const bar = selBar();
+    bar.hidden = selected.size === 0;
+    document.body.classList.toggle('selecting', selected.size > 0);
+    const c = document.getElementById('selcount');
+    if (c) c.textContent = selected.size + ' selected';
+  }
+  async function bulk(kind) {
+    if (kind === 'clear') { selected.clear(); applySel(); return; }
+    if (!selected.size || root.firstChild) return;
+    if (!destinations().length) { toast('Add a meal title first.'); return; }
+    const n = selected.size;
+    const dest = await choose((kind === 'move' ? 'Move ' : 'Add ') + n + (n === 1 ? ' product' : ' products') + ' to',
+      destinations().map((d) => ({ label: d.label, value: d.key })));
+    if (!dest) return;
+    const list = listFor(dest);
+    if (!list) return;
+    selected.forEach((v) => {
+      if (list.indexOf(v.id) < 0) list.push(v.id);
+      if (kind === 'move' && v.zone && v.zone !== 'tray' && v.zone !== dest) removeFrom(v.zone, v.id);
+    });
+    selected.clear();
+    commit();
+    toast((kind === 'move' ? 'Moved ' : 'Added ') + n + ' to ' + zoneLabel(dest));
   }
 
   // ---------- menus ----------
@@ -685,11 +742,17 @@
   // ---------- events ----------
   app.addEventListener('click', (e) => {
     if (dragging) return;
-    const t = e.target.closest('[data-view],[data-store],[data-sort],[data-open],[data-menu],[data-tmenu],[data-smenu],[data-addtitle],[data-export],[data-import],[data-account]');
+    const t = e.target.closest('[data-view],[data-store],[data-sort],[data-open],[data-menu],[data-sel],[data-tmenu],[data-smenu],[data-addtitle],[data-export],[data-import],[data-account]');
     if (!t) return;
     if (t.hasAttribute('data-view')) { state.view = t.dataset.view; saveUi(); render(); }
     else if (t.hasAttribute('data-store')) { state.store = t.dataset.store; render(); }
     else if (t.hasAttribute('data-sort')) { state.sort = (state.sort + 1) % SORTS.length; render(); }
+    else if (t.hasAttribute('data-sel')) {
+      const k = t.dataset.sel;
+      if (selected.has(k)) selected.delete(k);
+      else { const i = k.indexOf('|'); selected.set(k, { zone: k.slice(0, i), id: k.slice(i + 1) }); }
+      applySel();
+    }
     else if (t.hasAttribute('data-open')) { openSheet(t.dataset.open); }
     else if (t.hasAttribute('data-menu')) { cardMenu(t.dataset.menu, t.dataset.zone); }
     else if (t.hasAttribute('data-tmenu')) { titleMenu(t.dataset.tmenu); }

@@ -140,3 +140,17 @@ th.cust input::-webkit-outer-spin-button,th.cust input::-webkit-inner-spin-butto
 
 .oniony{color:var(--danger);font-weight:800;background:var(--tag1bg);border-radius:3px;padding:0 2px}
 .sheet>.opt.danger{align-self:flex-start;margin-top:4px}
+
+.cardsel{position:absolute;top:2px;left:2px;z-index:2;width:44px;height:44px;padding:0;border:0;background:none;display:flex;align-items:center;justify-content:center}
+.cardsel span{width:24px;height:24px;border-radius:12px;background:var(--surface);border:2px solid var(--line2);box-shadow:0 1px 3px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;color:transparent}
+.cardsel[aria-pressed="true"] span{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.card.sel{outline:3px solid var(--accent);outline-offset:-3px}
+#selbar{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--line2);box-shadow:0 -4px 14px rgba(0,0,0,.12)}
+#selbar[hidden]{display:none}
+#selbar .selcount{font-weight:700;margin-right:auto}
+body.selecting{padding-bottom:84px}
+@media (max-width:640px){
+  .cardsel{width:36px;height:36px;top:0;left:0}
+  .cardsel span{width:21px;height:21px;border-radius:11px}
+}
+#selbar .opt{min-height:44px;padding:0 12px;text-align:center;font-size:14px}
