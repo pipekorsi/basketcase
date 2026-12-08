@@ -2938,5 +2938,86 @@
       "remote": "https://assets.sainsburys-groceries.co.uk/gol/8237005/1/640x640.jpg",
       "inferred": true
     }
+  },
+  {
+    "id": "sbry-8224914",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/tropicana-pure-smooth-orange-fruit-juice-500ml",
+    "name": "Tropicana Pure Smooth Orange Fruit Juice 500ml",
+    "category": "Drinks & coffee",
+    "size": "500ml",
+    "price": {
+      "gbp": 1.75,
+      "unit": "£3.50/l",
+      "nectarGbp": 1.25,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "150ml",
+    "per100": {
+      "kcal": "41",
+      "fat": "<0.1",
+      "sat": "<0.1",
+      "carbs": "9.3",
+      "sugars": "8.6",
+      "fibre": "<0.5",
+      "protein": "0.8",
+      "salt": "<0.1"
+    },
+    "perServing": null,
+    "ingredients": "Orange juice",
+    "allergens": null,
+    "prep": [
+      "Shake well before serving"
+    ],
+    "storage": "Always store in the refrigerator. Use within 5 days of opening. (Values per 100ml.)",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8224914/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-1291834",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-fresh-packed-sage-20g",
+    "name": "Sainsbury's Fresh Packed Sage 20g",
+    "category": "Veg & salad",
+    "size": "20g",
+    "price": {
+      "gbp": 0.6,
+      "unit": "£30.00/kg",
+      "nectarGbp": null,
+      "asOf": "2026-10-20"
+    },
+    "servingLabel": "10g",
+    "per100": {
+      "kcal": "199",
+      "fat": "4.6",
+      "sat": "2.6",
+      "carbs": "15.6",
+      "sugars": "<0.5",
+      "fibre": "40.0",
+      "protein": "3.9",
+      "salt": "0.10"
+    },
+    "perServing": {
+      "kcal": "20",
+      "fat": "<0.5",
+      "sat": "0.3",
+      "carbs": "1.6",
+      "sugars": "<0.5",
+      "fibre": "4.0",
+      "protein": "<0.5",
+      "salt": "<0.01"
+    },
+    "ingredients": "Sage",
+    "allergens": null,
+    "prep": [
+      "Perfect in stuffing"
+    ],
+    "storage": "Keep refrigerated.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/1291834/1/640x640.jpg",
+      "inferred": true
+    }
   }
 ]
