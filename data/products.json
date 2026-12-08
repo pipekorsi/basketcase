@@ -3287,5 +3287,415 @@
       "remote": "https://assets.sainsburys-groceries.co.uk/gol/7736188/1/640x640.jpg",
       "inferred": true
     }
+  },
+  {
+    "id": "sbry-7537809",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/charlie-bigham-s-fish-pie-655g-serves-2",
+    "name": "Charlie Bigham's Fish Pie 655g (Serves 2)",
+    "category": "Pasta & ready meals",
+    "size": "655g",
+    "price": {
+      "gbp": 9.95,
+      "unit": "£15.19/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "½ pack (327.5g)",
+    "per100": {
+      "kcal": "137",
+      "fat": "8.1",
+      "sat": "4.1",
+      "carbs": "8.7",
+      "sugars": "1.3",
+      "fibre": "0.8",
+      "protein": "7",
+      "salt": "0.6"
+    },
+    "perServing": {
+      "kcal": "450",
+      "fat": "26.6",
+      "sat": "13.3",
+      "carbs": "28.5",
+      "sugars": "4.1",
+      "fibre": "2.6",
+      "protein": "22.9",
+      "salt": "1.9"
+    },
+    "ingredients": "Potatoes, milk, hake (11%) (fish), salmon (11%) (fish), double cream (milk), smoked haddock (3%) (fish), butter (milk), fortified flour (wheat flour, calcium carbonate, niacin, iron, folic acid, thiamin), Cheddar cheese (milk), spinach, salt, parsley, free-range egg, rapeseed oil, fish stock (rapeseed oil, fish powder, salt, anchovies (fish), cod powder (fish), smoked salt, water, sugar), lemon juice, Dijon mustard (water, mustard seeds, vinegar, salt), yeast, paprika",
+    "allergens": "Milk, fish, wheat (gluten), egg, mustard (inferred from ingredients). May contain peanuts, nuts, sesame.",
+    "prep": [
+      "Oven only: 220°C (fan 200°C, gas 7) for 35 min. Remove film, place on a baking tray in the centre. Check piping hot. Not for microwave or air fryer. Do not grill."
+    ],
+    "storage": "Keep flat in the fridge below 5°C. Freeze before the use-by date and eat within one month. Defrost thoroughly before cooking.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7537809/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-7544427",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-cod-in-parsley-sauce-400g-serves-1",
+    "name": "Sainsbury's Cod in Parsley Sauce 400g (Serves 1)",
+    "category": "Pasta & ready meals",
+    "size": "400g",
+    "price": {
+      "gbp": 4.15,
+      "unit": "£10.38/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "1 pack",
+    "per100": {
+      "kcal": "85",
+      "fat": "1.8",
+      "sat": "1.1",
+      "carbs": "9.0",
+      "sugars": "2.6",
+      "fibre": "1.9",
+      "protein": "7.0",
+      "salt": "0.30"
+    },
+    "perServing": {
+      "kcal": "311",
+      "fat": "6.7",
+      "sat": "3.9",
+      "carbs": "33.3",
+      "sugars": "9.6",
+      "fibre": "6.9",
+      "protein": "25.9",
+      "salt": "1.10"
+    },
+    "ingredients": "Potato, Atlantic cod (fish) (22%), skimmed cows' milk, peas (11%), carrot (11%), whole cows' milk, single cream (cows' milk), salted butter (butter (cows' milk), salt), wheat flour (wheat flour, calcium carbonate, folic acid, iron, niacin, thiamin), cornflour, lemon juice, salt, parsley, white pepper, lemon zest, bay leaf powder, nutmeg",
+    "allergens": "Fish, milk, wheat (gluten)",
+    "prep": [
+      "Microwave from chilled: 800W 5 min 30 / 900W 5 min; from frozen 9 min 30 / 9 min. Stir mash halfway, re-cover, stand 1 min",
+      "Oven from chilled: 190°C (fan 170°C, gas 5) 25 min; from frozen 45 min"
+    ],
+    "storage": "Keep refrigerated, use by the date on the pack. Freezable: use within 3 months; once defrosted use the same day.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7544427/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-7161384",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-fish-pie-400g-serves-1",
+    "name": "Sainsbury's Fish Pie 400g (Serves 1)",
+    "category": "Pasta & ready meals",
+    "size": "400g",
+    "price": {
+      "gbp": 3.85,
+      "unit": "£9.63/kg",
+      "nectarGbp": "Any 2 for £6.00 with Nectar",
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "1 pack",
+    "per100": {
+      "kcal": "122",
+      "fat": "4.4",
+      "sat": "2.7",
+      "carbs": "11.9",
+      "sugars": "2.0",
+      "fibre": "0.8",
+      "protein": "8.4",
+      "salt": "0.38"
+    },
+    "perServing": {
+      "kcal": "445",
+      "fat": "16.0",
+      "sat": "10.0",
+      "carbs": "43.4",
+      "sugars": "7.4",
+      "fibre": "3.0",
+      "protein": "30.5",
+      "salt": "1.39"
+    },
+    "ingredients": "Potato (44%), whole cows' milk, Alaska pollock (13%), smoked haddock (7%) (haddock, salt), extra mature and mature Cheddar cheeses, salted butter (milk, salt), cornflour, wheat flour (fortified with calcium carbonate, folic acid, iron, niacin, thiamin), lemon juice, salt, yeast extract powder, parsley, white pepper, yeast, sugar, water, mustard flour, wheat gluten, spirit vinegar, paprika, caramelised sugar powder, turmeric powder, mustard bran",
+    "allergens": "Milk, fish (pollock, haddock), wheat (gluten), mustard",
+    "prep": [
+      "Microwave from chilled: 800W 6 min 30 / 900W 6 min; from frozen 11 min 30 / 11 min",
+      "Oven from chilled: 200°C (fan 180°C, gas 6) 30 min; from frozen 45 min",
+      "Check piping hot, stand 1 min"
+    ],
+    "storage": "Keep refrigerated; do not exceed use-by. Freeze as soon as possible and within use-by; use within 3 months. Once defrosted use the same day.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7161384/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-7214575",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-calorie-counted-400g-fish-pie-be-good-to-yourself-serves-1",
+    "name": "Sainsbury's Calorie Counted Fish Pie, Be Good To Yourself 400g",
+    "category": "Pasta & ready meals",
+    "size": "400g",
+    "price": {
+      "gbp": 3.75,
+      "unit": "£9.38/kg",
+      "nectarGbp": "Any 2 for £6.00 with Nectar",
+      "asOf": "2026-10-11"
+    },
+    "servingLabel": "1 pack",
+    "per100": {
+      "kcal": "93",
+      "fat": "2.2",
+      "sat": "1.3",
+      "carbs": "11.3",
+      "sugars": "1.1",
+      "fibre": "0.7",
+      "protein": "6.7",
+      "salt": "0.40"
+    },
+    "perServing": {
+      "kcal": "347",
+      "fat": "8.1",
+      "sat": "4.8",
+      "carbs": "42.1",
+      "sugars": "4.1",
+      "fibre": "2.6",
+      "protein": "25.1",
+      "salt": "1.49"
+    },
+    "ingredients": "Potato, Alaska pollock (Theragra chalcogramma) (fish) (20%), water, whole cows' milk, skimmed cows' milk, single cream (cows' milk), extra mature Cheddar cheese (2.5%) (cows' milk), fish stock (fish bones, fish skin, water, cornflour, sugar, salt, sunflower oil, black pepper extract), cornflour, lemon juice, Dijon mustard (water, mustard seed, spirit vinegar, salt), parsley, salt, white pepper",
+    "allergens": "Fish, milk, mustard (inferred from ingredients)",
+    "prep": [
+      "Microwave from chilled: 800W 6 min 30 / 900W 6 min; from frozen 11 min / 10 min 30",
+      "Oven 200°C (fan 180°C, gas 6): chilled 30 min, frozen 50 min",
+      "Air fryer 150°C: chilled 20 min, frozen 35 min"
+    ],
+    "storage": "Keep refrigerated; do not exceed use-by. Freeze as soon as possible; use within 3 months. Once defrosted use the same day.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7214575/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-6020572",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-400g-british-mashed-potato-taste-the-difference",
+    "name": "Sainsbury's British Mashed Potato, Taste the Difference 400g",
+    "category": "Veg & salad",
+    "size": "400g",
+    "price": {
+      "gbp": 3.0,
+      "unit": "£7.50/kg",
+      "nectarGbp": 2.5,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "½ pack",
+    "per100": {
+      "kcal": "134",
+      "fat": "7.1",
+      "sat": "5.0",
+      "carbs": "14.9",
+      "sugars": "<0.5",
+      "fibre": "2.0",
+      "protein": "1.5",
+      "salt": "0.47"
+    },
+    "perServing": {
+      "kcal": "242",
+      "fat": "12.9",
+      "sat": "9.1",
+      "carbs": "27.0",
+      "sugars": "<0.5",
+      "fibre": "3.6",
+      "protein": "2.8",
+      "salt": "0.85"
+    },
+    "ingredients": "Potato (83%), double cream (8%) (cows' milk), salted butter (5%) (made from cows' milk and salt), semi-skimmed cows' milk, salt, cracked black pepper",
+    "allergens": "Milk",
+    "prep": [
+      "Microwave from chilled: 800W 6 min / 900W 5 min 30; from frozen 12 min / 11 min. Stir halfway, stand 1 min"
+    ],
+    "storage": "Keep refrigerated. Once opened eat within 1 day. Freeze as soon as possible and eat within 1 month.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/6020572/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-8165956",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-365g-honey-orange-carrots-taste-the-difference",
+    "name": "Sainsbury's Honey & Orange Carrots, Taste the Difference 365g",
+    "category": "Veg & salad",
+    "size": "365g",
+    "price": {
+      "gbp": 3.3,
+      "unit": "£9.04/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "½ pack",
+    "per100": {
+      "kcal": "58",
+      "fat": "1.6",
+      "sat": "0.1",
+      "carbs": "8.6",
+      "sugars": "8.3",
+      "fibre": "3.3",
+      "protein": "0.6",
+      "salt": "0.35"
+    },
+    "perServing": {
+      "kcal": "85",
+      "fat": "2.4",
+      "sat": "0.2",
+      "carbs": "12.7",
+      "sugars": "12.2",
+      "fibre": "4.8",
+      "protein": "0.8",
+      "salt": "0.52"
+    },
+    "ingredients": "Carrot, glaze (10%) (water, marmalade (sugar, orange), brown sugar, white wine vinegar, honey, concentrated orange juice, cornflour, ginger purée, orange zest, salt, gelling agent: pectin, cinnamon), rapeseed oil, salt, thyme, black pepper",
+    "allergens": null,
+    "prep": [
+      "Oven from chilled: 200°C (fan 180°C, gas 6). Remove sleeve and film, tray on middle shelf, add sachet contents after 8 min, cook 30-35 min in total. Check piping hot, stand 1 min"
+    ],
+    "storage": "Keep refrigerated. Do not freeze. Do not eat after the use-by date.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8165956/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-8233567",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-220g-green-vegetable-trio-taste-the-difference",
+    "name": "Sainsbury's Green Vegetable Trio, Taste the Difference 220g",
+    "category": "Veg & salad",
+    "size": "220g",
+    "price": {
+      "gbp": 3.3,
+      "unit": "£15.00/kg",
+      "nectarGbp": null,
+      "asOf": "2026-10-12"
+    },
+    "servingLabel": "½ pack",
+    "per100": {
+      "kcal": "101",
+      "fat": "4.0",
+      "sat": "2.3",
+      "carbs": "7.9",
+      "sugars": "4.8",
+      "fibre": "6.6",
+      "protein": "5.0",
+      "salt": "0.20"
+    },
+    "perServing": {
+      "kcal": "96",
+      "fat": "3.8",
+      "sat": "2.2",
+      "carbs": "7.5",
+      "sugars": "4.6",
+      "fibre": "6.2",
+      "protein": "4.8",
+      "salt": "0.19"
+    },
+    "ingredients": "Petits pois (55%), cavolo nero (27%), Tenderstem broccoli (14%), salt and cracked black pepper butter (butter (cows' milk), salt, cracked black pepper)",
+    "allergens": "Milk",
+    "prep": [
+      "Microwave from chilled (not frozen): pierce film, full power 2 min; peel back film, stir, re-cover, 2 more min (800W) or 1 min 30 (900W). Stir, check piping hot, stand 1 min"
+    ],
+    "storage": "Keep refrigerated. Once opened consume within 2 days. Do not freeze.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8233567/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-8233508",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-carrots-sweetcorn-peas-broccoli-with-a-salt-pepper-butter-350g",
+    "name": "Sainsbury's Carrots, Sweetcorn, Peas & Broccoli with a Salt & Pepper Butter 350g",
+    "category": "Veg & salad",
+    "size": "350g",
+    "price": {
+      "gbp": 2.65,
+      "unit": "£7.57/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "½ pack",
+    "per100": {
+      "kcal": "71",
+      "fat": "2.5",
+      "sat": "1.2",
+      "carbs": "7.1",
+      "sugars": "4.9",
+      "fibre": "4.1",
+      "protein": "3.0",
+      "salt": "0.13"
+    },
+    "perServing": {
+      "kcal": "121",
+      "fat": "4.3",
+      "sat": "2.0",
+      "carbs": "12.1",
+      "sugars": "8.3",
+      "fibre": "7.0",
+      "protein": "5.0",
+      "salt": "0.22"
+    },
+    "ingredients": "Carrot (29%), sweetcorn (23%), peas (23%), broccoli (23%), salt and cracked black pepper butter (butter (cows' milk), salt, cracked black pepper)",
+    "allergens": "Milk",
+    "prep": [
+      "Microwave from chilled (not frozen): pierce film, full power 2 min (800W) / 1 min 30 (900W); peel back film, stir, re-cover, 1 min 30 more; stand 1 min"
+    ],
+    "storage": "Keep refrigerated. Consume within 2 days of opening. Do not freeze.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8233508/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-8271130",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-600g-roasted-parsnip-wedges-with-maple-mustard-butter-taste-the-difference",
+    "name": "Sainsbury's Roasted Parsnip Wedges with Maple & Mustard Butter, Taste the Difference 600g",
+    "category": "Veg & salad",
+    "size": "600g",
+    "price": {
+      "gbp": 3.5,
+      "unit": "£5.83/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "¼ pack",
+    "per100": {
+      "kcal": "97",
+      "fat": "4.9",
+      "sat": "2.4",
+      "carbs": "9.1",
+      "sugars": "7.7",
+      "fibre": "4.5",
+      "protein": "1.8",
+      "salt": "0.10"
+    },
+    "perServing": {
+      "kcal": "115",
+      "fat": "5.9",
+      "sat": "2.8",
+      "carbs": "10.8",
+      "sugars": "9.1",
+      "fibre": "5.4",
+      "protein": "2.1",
+      "salt": "0.11"
+    },
+    "ingredients": "Parsnip (92%) (sulphites), maple and mustard butter (5%) (butter (cows' milk), maple syrup, water, mustard seeds, spirit vinegar, sea salt, salt, cinnamon, pimento), rapeseed oil, thyme",
+    "allergens": "Sulphites, milk, mustard",
+    "prep": [
+      "Oven from chilled: 200°C (fan 180°C, gas 6) 45 min. Add the butter and thyme leaves 10 min before the end and stir"
+    ],
+    "storage": "Keep refrigerated. Once opened use within 2 days. Do not freeze.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8271130/1/640x640.jpg",
+      "inferred": true
+    }
   }
 ]
