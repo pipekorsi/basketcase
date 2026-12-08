@@ -827,5 +827,275 @@
       "remote": "https://assets.sainsburys-groceries.co.uk/gol/8037552/1/640x640.jpg",
       "inferred": true
     }
+  },
+  {
+    "id": "sbry-7916565",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-british-wafer-thin-cooked-chicken-slices-150g",
+    "name": "Sainsbury's British Wafer Thin Cooked Chicken Slices 150g",
+    "category": "Meat & fish",
+    "size": "150g",
+    "price": {
+      "gbp": 2.0,
+      "unit": "£13.33/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "3 slices",
+    "per100": {
+      "kcal": "121kcal",
+      "fat": "4.1g",
+      "sat": "1.2g",
+      "carbs": "1.7g",
+      "sugars": "<0.5g",
+      "fibre": "<0.5g",
+      "protein": "19.2g",
+      "salt": "1.23g"
+    },
+    "perServing": {
+      "kcal": "26kcal",
+      "fat": "0.9g",
+      "sat": "0.3g",
+      "carbs": "<0.5g",
+      "sugars": "<0.5g",
+      "fibre": "<0.5g",
+      "protein": "4.1g",
+      "salt": "0.26g"
+    },
+    "ingredients": "Chicken (84%), Water, Potato Starch, Salt, Stabiliser: Triphosphates, Dextrose",
+    "allergens": "Not suitable for customers with an allergy to egg due to manufacturing methods",
+    "prep": [
+      "Ready to eat, serve chilled"
+    ],
+    "storage": "Keep refrigerated. Once opened, use within 2 days.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7916565/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-free-range-egg-cress",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-free-range-egg-cress-on-malted-bread-sandwich",
+    "name": "Sainsbury's Free Range Egg & Cress on Malted Bread Sandwich",
+    "category": "Sandwiches",
+    "size": "1 sandwich",
+    "price": {
+      "gbp": 1.8,
+      "unit": "£1.80/ea",
+      "nectarGbp": null,
+      "asOf": "2026-10-14"
+    },
+    "servingLabel": "1 sandwich",
+    "per100": {
+      "kcal": "184kcal",
+      "fat": "8.0g",
+      "sat": "1.7g",
+      "carbs": "16.2g",
+      "sugars": "1.4g",
+      "fibre": "3.1g",
+      "protein": "10.4g",
+      "salt": "0.68g"
+    },
+    "perServing": {
+      "kcal": "326kcal",
+      "fat": "14.2g",
+      "sat": "2.9g",
+      "carbs": "28.6g",
+      "sugars": "2.4g",
+      "fibre": "5.5g",
+      "protein": "18.4g",
+      "salt": "1.20g"
+    },
+    "ingredients": "Malted bread (wheat flour, water, wheat bran, yeast, salt, rapeseed oil and other malted wheat and barley components), whole free range egg (38%), mayonnaise (including egg yolk, rapeseed oil, mustard seeds), cress (4.5%), salt, ground black pepper",
+    "allergens": "Wheat, barley (gluten), egg, mustard",
+    "prep": [
+      "Ready to eat, serve chilled"
+    ],
+    "storage": "Keep refrigerated. Consume immediately once opened. Do not exceed the use-by date.",
+    "image": {
+      "remote": null,
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-smoked-ham-cheddar",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-smoked-ham-cheddar-on-malted-bread-sandwich",
+    "name": "Sainsbury's Smoked Ham & Cheddar on Malted Bread Sandwich",
+    "category": "Sandwiches",
+    "size": "1 sandwich",
+    "price": {
+      "gbp": 3.1,
+      "unit": "£3.10/ea",
+      "nectarGbp": null,
+      "asOf": "2026-10-14"
+    },
+    "servingLabel": "1 sandwich",
+    "per100": {
+      "kcal": "227kcal",
+      "fat": "9.9g",
+      "sat": "3.9g",
+      "carbs": "18.6g",
+      "sugars": "1.5g",
+      "fibre": "3.3g",
+      "protein": "14.3g",
+      "salt": "1.16g"
+    },
+    "perServing": {
+      "kcal": "391kcal",
+      "fat": "17.0g",
+      "sat": "6.7g",
+      "carbs": "31.9g",
+      "sugars": "2.6g",
+      "fibre": "5.7g",
+      "protein": "24.6g",
+      "salt": "2.00g"
+    },
+    "ingredients": "Malted bread, oak smoked formed ham with added water, medium mature Cheddar cheese, mayonnaise",
+    "allergens": "Likely wheat (gluten), milk, egg, mustard (inferred from ingredients; bold allergens not visible on page)",
+    "prep": [
+      "Ready to eat, serve chilled"
+    ],
+    "storage": "Keep refrigerated. Consume immediately once opened. Do not exceed the use-by date.",
+    "image": {
+      "remote": null,
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-blt-malted",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-blt-on-malted-bread-sandwich",
+    "name": "Sainsbury's BLT on Malted Bread Sandwich",
+    "category": "Sandwiches",
+    "size": "1 sandwich",
+    "price": {
+      "gbp": 3.1,
+      "unit": "£3.10/ea",
+      "nectarGbp": null,
+      "asOf": "2026-10-10"
+    },
+    "servingLabel": "1 sandwich",
+    "per100": {
+      "kcal": "209kcal",
+      "fat": "8.0g",
+      "sat": "2.0g",
+      "carbs": "22.0g",
+      "sugars": "1.9g",
+      "fibre": "2.6g",
+      "protein": "11.1g",
+      "salt": "0.85g"
+    },
+    "perServing": {
+      "kcal": "393kcal",
+      "fat": "15.0g",
+      "sat": "3.8g",
+      "carbs": "41.3g",
+      "sugars": "3.6g",
+      "fibre": "4.9g",
+      "protein": "20.9g",
+      "salt": "1.60g"
+    },
+    "ingredients": "Malted bread (wheat flour, water, wheat bran, malted wheat flakes, yeast, salt, malted barley flour, rapeseed oil, and others), tomatoes 17%, Beechwood smoked bacon 16%, mayonnaise, lettuce 8%",
+    "allergens": "Gluten (wheat, barley), egg (inferred from ingredients)",
+    "prep": [
+      "Ready to eat, serve chilled"
+    ],
+    "storage": "Keep refrigerated. Consume immediately once opened. Do not exceed the use-by date.",
+    "image": {
+      "remote": null,
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-7799020",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-tuna-mayo-on-oatmeal-bread-sandwich",
+    "name": "Sainsbury's Tuna Mayo on Oatmeal Bread Sandwich",
+    "category": "Sandwiches",
+    "size": "1 sandwich",
+    "price": {
+      "gbp": 1.8,
+      "unit": "£1.80/ea",
+      "nectarGbp": null,
+      "asOf": "2026-10-18"
+    },
+    "servingLabel": "1 sandwich",
+    "per100": {
+      "kcal": "194kcal",
+      "fat": "4.7g",
+      "sat": "0.5g",
+      "carbs": "24.9g",
+      "sugars": "2.3g",
+      "fibre": "2.3g",
+      "protein": "11.9g",
+      "salt": "0.68g"
+    },
+    "perServing": {
+      "kcal": "272kcal",
+      "fat": "6.6g",
+      "sat": "0.7g",
+      "carbs": "34.9g",
+      "sugars": "3.3g",
+      "fibre": "3.2g",
+      "protein": "16.6g",
+      "salt": "0.95g"
+    },
+    "ingredients": "Oatmeal bread (wheat flour, water, oatmeal, wheat bran, yeast, salt, wheat gluten, emulsifiers, malted barley flour, rapeseed oil, wheat starch), skipjack tuna 25% (tuna, water, salt), mayonnaise (water, rapeseed oil, cornflour, spirit vinegar, free range egg yolk, sugar, white wine vinegar, lemon juice, salt, mustard seeds)",
+    "allergens": "Cereals containing gluten (wheat, oats, barley), fish, egg, mustard",
+    "prep": [
+      "Ready to eat, serve chilled"
+    ],
+    "storage": "Keep refrigerated. Consume immediately once opened. Do not exceed the use-by date.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7799020/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-7798864",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-chicken-bacon-with-black-pepper-mayo-on-malted-bread-sandwich",
+    "name": "Sainsbury's Chicken & Bacon with Black Pepper Mayo on Malted Bread Sandwich",
+    "category": "Sandwiches",
+    "size": "1 sandwich",
+    "price": {
+      "gbp": 3.1,
+      "unit": "£3.10/ea",
+      "nectarGbp": null,
+      "asOf": "2026-10-28"
+    },
+    "servingLabel": "1 sandwich",
+    "per100": {
+      "kcal": "233kcal",
+      "fat": "9.5g",
+      "sat": "2.2g",
+      "carbs": "19.8g",
+      "sugars": "1.7g",
+      "fibre": "3.2g",
+      "protein": "15.5g",
+      "salt": "0.79g"
+    },
+    "perServing": {
+      "kcal": "433kcal",
+      "fat": "17.6g",
+      "sat": "4.1g",
+      "carbs": "36.8g",
+      "sugars": "3.2g",
+      "fibre": "6.0g",
+      "protein": "28.9g",
+      "salt": "1.47g"
+    },
+    "ingredients": "Malted bread (wheat flour, water, wheat bran, malted barley flour, yeast, salt, rapeseed oil and others), sliced chicken breast (26%), black pepper mayonnaise (including free range egg yolk and mustard seeds), beechwood smoked bacon (11%)",
+    "allergens": "Wheat (gluten), barley, egg, mustard",
+    "prep": [
+      "Ready to eat, serve chilled"
+    ],
+    "storage": "Keep refrigerated. Consume immediately once opened. Do not exceed the use-by date.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7798864/1/640x640.jpg",
+      "inferred": true
+    }
   }
 ]
