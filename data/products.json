@@ -907,8 +907,8 @@
       "protein": "24.6",
       "salt": "2.00"
     },
-    "ingredients": "Malted bread, oak smoked formed ham with added water, medium mature Cheddar cheese, mayonnaise",
-    "allergens": "Likely wheat (gluten), milk, egg, mustard (inferred from ingredients; bold allergens not visible on page)",
+    "ingredients": "Malted bread (wheat flours and grains, water, yeast, salt, rapeseed oil, emulsifiers, flour treatment agent), oak smoked formed ham with added water (23%) (pork, water, salt, stabiliser, antioxidant, preservative), mature Cheddar cheese (17%) (cows' milk), mayonnaise (water, rapeseed oil, cornflour, vinegars, pasteurised free range egg yolk, lemon juice, sugar, salt, mustard seeds)",
+    "allergens": "Wheat (gluten), milk, egg, mustard (inferred from ingredients)",
     "prep": [
       "Ready to eat, serve chilled"
     ],
@@ -1204,8 +1204,8 @@
     "servingLabel": null,
     "per100": null,
     "perServing": null,
-    "ingredients": "Brie full fat soft cheese, cranberry chutney, mayonnaise, spinach and black pepper on malted bread (page description, not a full ingredients list)",
-    "allergens": null,
+    "ingredients": "Malted bread (wheat flour, water, wheat bran, malted wheat flakes, wheat gluten, yeast, salt, malted barley flour, emulsifiers, rapeseed oil, flour treatment agent (ascorbic acid), wheat starch), brie full fat soft cheese (25%) (cows' milk), cranberry chutney (11%) (cranberries, sugar, plum purée, water, red wine vinegar, concentrated lemon juice, cornflour, sunflower oil), mayonnaise (water, rapeseed oil, cornflour, spirit vinegar, pasteurised free range egg yolk, concentrated lemon juice, sugar, white wine vinegar, salt, mustard seeds), spinach (6%), ground black pepper, salt",
+    "allergens": "Wheat (gluten), barley, milk, egg, mustard",
     "prep": [
       "Ready to eat, serve chilled"
     ],
@@ -2384,7 +2384,7 @@
       "salt": "<0.01"
     },
     "perServing": null,
-    "ingredients": "Sugar snap peas, Tenderstem broccoli, asparagus (page description)",
+    "ingredients": "Sugar snap peas, Tenderstem® broccoli, asparagus (the store page gives no separate ingredients list)",
     "allergens": null,
     "prep": [
       "Stir-fry: heat 5ml oil, add veg, stir 4-5 min",
