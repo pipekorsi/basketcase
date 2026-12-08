@@ -3037,5 +3037,255 @@
       "remote": "https://assets.sainsburys-groceries.co.uk/gol/1291834/1/640x640.jpg",
       "inferred": true
     }
+  },
+  {
+    "id": "sbry-7916887",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-british-smoked-mackerel-fillets-140g",
+    "name": "Sainsbury's British Smoked Mackerel Fillets 140g",
+    "category": "Meat & fish",
+    "size": "140g",
+    "price": {
+      "gbp": 3.75,
+      "unit": "£26.79/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "½ pack",
+    "per100": {
+      "kcal": "299",
+      "fat": "19.4",
+      "sat": "5.1",
+      "carbs": "10.3",
+      "sugars": "<0.5",
+      "fibre": "<0.5",
+      "protein": "20.6",
+      "salt": "1.96"
+    },
+    "perServing": {
+      "kcal": "210",
+      "fat": "13.6",
+      "sat": "3.5",
+      "carbs": "7.2",
+      "sugars": "<0.5",
+      "fibre": "<0.5",
+      "protein": "14.4",
+      "salt": "1.37"
+    },
+    "ingredients": "Mackerel (Scomber scombrus) (fish) (97%), salt",
+    "allergens": "Fish",
+    "prep": [
+      "Ready to eat, or grill on moderate heat 6-7 min, turning occasionally, until piping hot"
+    ],
+    "storage": "Keep refrigerated. Once opened use within 24 hours. Freezable; once defrosted use same day, do not refreeze.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7916887/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-7567509",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/leerdammer-light-dutch-cheese-slices-x8-160g",
+    "name": "Leerdammer Light Dutch Cheese Slices x8 160g",
+    "category": "Eggs & dairy",
+    "size": "160g (8 slices)",
+    "price": {
+      "gbp": 2.35,
+      "unit": "£14.69/kg",
+      "nectarGbp": 1.75,
+      "asOf": "2026-10-26"
+    },
+    "servingLabel": "1 slice (20g)",
+    "per100": {
+      "kcal": "262",
+      "fat": "16",
+      "sat": "10.5",
+      "carbs": "<0.5",
+      "sugars": "<0.5",
+      "fibre": null,
+      "protein": "29.5",
+      "salt": "1.5"
+    },
+    "perServing": {
+      "kcal": "52",
+      "fat": "3.2",
+      "sat": "2.1",
+      "carbs": "<0.5",
+      "sugars": "<0.5",
+      "fibre": null,
+      "protein": "5.9",
+      "salt": "<0.5"
+    },
+    "ingredients": "Milk, salt, lactic ferments, vegetarian rennet (as listed on the page)",
+    "allergens": "Milk",
+    "prep": [
+      "Ready to eat: sandwiches, snacking, lunchboxes"
+    ],
+    "storage": "Keep refrigerated between +4°C and +8°C.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7567509/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-6338120",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-red-leicester-cheese-slices-240g",
+    "name": "Sainsbury's Red Leicester Cheese Slices 240g",
+    "category": "Eggs & dairy",
+    "size": "240g (10 slices)",
+    "price": {
+      "gbp": 2.65,
+      "unit": "£11.04/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "1 slice (~24g)",
+    "per100": {
+      "kcal": "403",
+      "fat": "33.6",
+      "sat": "21.1",
+      "carbs": "<0.5",
+      "sugars": "<0.5",
+      "fibre": "<0.5",
+      "protein": "25.0",
+      "salt": "1.66"
+    },
+    "perServing": {
+      "kcal": "97",
+      "fat": "8.1",
+      "sat": "5.1",
+      "carbs": "<0.5",
+      "sugars": "<0.5",
+      "fibre": "<0.5",
+      "protein": "6.0",
+      "salt": "0.40"
+    },
+    "ingredients": "Red Leicester cheese (cows' milk), colour: annatto norbixin",
+    "allergens": "Milk",
+    "prep": [],
+    "storage": "Keep refrigerated. Once opened use within 3 days and rewrap airtight.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/6338120/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-8024535",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/cathedral-city-lighter-mature-cheddar-cheese-slices-x6-150g",
+    "name": "Cathedral City Lighter Mature Cheddar Cheese Slices x6 150g",
+    "category": "Eggs & dairy",
+    "size": "150g (6 slices)",
+    "price": {
+      "gbp": 2.6,
+      "unit": "£17.33/kg",
+      "nectarGbp": null,
+      "asOf": "2026-10-24"
+    },
+    "servingLabel": "1 slice (25g)",
+    "per100": {
+      "kcal": "310",
+      "fat": "21.5",
+      "sat": "13.6",
+      "carbs": "<0.5",
+      "sugars": "<0.5",
+      "fibre": null,
+      "protein": "29.1",
+      "salt": "1.8"
+    },
+    "perServing": {
+      "kcal": "78",
+      "fat": "5.4",
+      "sat": "3.4",
+      "carbs": "<0.1",
+      "sugars": "<0.1",
+      "fibre": null,
+      "protein": "7.3",
+      "salt": "0.5"
+    },
+    "ingredients": null,
+    "allergens": "Milk",
+    "prep": [
+      "Large slices for sandwiches; makes 6 sandwiches"
+    ],
+    "storage": "Keep refrigerated below 5°C. Best used within 5 days of opening.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8024535/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-7736185",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/tropicana-pure-smooth-orange-fruit-juice-300ml",
+    "name": "Tropicana Pure Smooth Orange Fruit Juice 300ml",
+    "category": "Drinks & coffee",
+    "size": "300ml",
+    "price": {
+      "gbp": 2.25,
+      "unit": "£7.50/l",
+      "nectarGbp": null,
+      "asOf": "2026-10-14"
+    },
+    "servingLabel": "150ml",
+    "per100": {
+      "kcal": "40",
+      "fat": "<0.1",
+      "sat": "<0.1",
+      "carbs": "9.3",
+      "sugars": "8.6",
+      "fibre": "<0.1",
+      "protein": "0.8",
+      "salt": "<0.1"
+    },
+    "perServing": null,
+    "ingredients": "Orange juice",
+    "allergens": null,
+    "prep": [
+      "Shake well before serving"
+    ],
+    "storage": "Keep refrigerated. Use within 5 days of opening. (Values per 100ml.)",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7736185/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-7736188",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/tropicana-pure-orange-fruit-juice-with-bits-300ml",
+    "name": "Tropicana Pure Orange Fruit Juice with Bits 300ml",
+    "category": "Drinks & coffee",
+    "size": "300ml",
+    "price": {
+      "gbp": 2.25,
+      "unit": "£7.50/l",
+      "nectarGbp": null,
+      "asOf": "2026-10-25"
+    },
+    "servingLabel": "150ml",
+    "per100": {
+      "kcal": "41",
+      "fat": "<0.1",
+      "sat": "<0.1",
+      "carbs": "9.3",
+      "sugars": "8.6",
+      "fibre": "<0.5",
+      "protein": "0.8",
+      "salt": "<0.1"
+    },
+    "perServing": null,
+    "ingredients": "Orange juice",
+    "allergens": null,
+    "prep": [
+      "Shake well before serving"
+    ],
+    "storage": "Always store in the refrigerator. (Values per 100ml.)",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7736188/1/640x640.jpg",
+      "inferred": true
+    }
   }
 ]
