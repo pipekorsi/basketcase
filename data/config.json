@@ -1,1 +1,5 @@
-{"gbpHuf": 420, "categories": ["Veg & salad", "Bread & bakery", "Sandwiches", "Eggs & dairy", "Meat & fish", "Snacks & crackers", "Pasta & ready meals", "Grains & cereals"], "updated": "2026-12-08"}
+{
+  "gbpHuf": 420,
+  "categories": ["Veg & salad", "Bread & bakery", "Sandwiches", "Eggs & dairy"],
+  "updated": "2026-12-08"
+}
