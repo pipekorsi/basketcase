@@ -72,11 +72,11 @@ h1 img{border-radius:9px;display:block}
 .huf{font-size:13px;color:var(--muted)}
 .macros{border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:6px}
 .kcal{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:6px}
-.kcal b{font-size:15px;white-space:nowrap}
+.kcal b{font-size:13px;font-weight:500;white-space:nowrap}
 .m svg{width:16px;height:16px;flex:none}
 .kcal small{font-size:11px;color:var(--muted)}
-.mrow{display:flex;justify-content:space-between;gap:1px;font-size:11.5px;font-weight:600;white-space:nowrap}
-.m{position:relative;display:flex;align-items:center;gap:2px}
+.mrow{display:flex;justify-content:space-between;gap:1px;font-size:10.5px;font-weight:400;white-space:nowrap;min-width:0}
+.m{position:relative;display:flex;align-items:center;gap:2px;min-width:0}
 .note{margin:0;font-size:12px;line-height:1.5;color:var(--muted)}
 .empty{color:var(--muted);font-size:14px}
 .overlay{position:fixed;top:0;right:0;bottom:0;left:0;display:flex;align-items:flex-end;justify-content:center;z-index:10}
@@ -121,10 +121,10 @@ th.cust input{width:54px;box-sizing:border-box;height:34px;text-align:right;font
   .price{font-size:14px}
   .huf{font-size:11px;flex-basis:100%}
   .macros{padding-top:6px;gap:4px}
-  .kcal b{font-size:13px}
+  .kcal b{font-size:12px}
   .kcal small{display:none}
-  .mrow{display:grid;grid-template-columns:1fr 1fr;gap:3px 4px;font-size:11px}
-  .m svg{width:14px;height:14px}
+  .mrow{display:grid;grid-template-columns:1fr 1fr;gap:3px 4px;font-size:10px}
+  .m svg{width:13px;height:13px}
 }
 @media (max-width:400px){
   h1{font-size:21px;gap:6px}
