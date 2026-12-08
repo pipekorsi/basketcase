@@ -257,8 +257,8 @@
       "protein": "30.1",
       "salt": "1.27"
     },
-    "ingredients": "Malted bread (wheat flour, water, wheat bran, malted wheat flakes, wheat gluten, yeast, salt, malted barley flour, emulsifiers, rapeseed oil, flour treatment agent, wheat starch), sliced cooked chicken breast (27%, with rice starch and salt), black pepper mayonnaise (13%, with rapeseed oil, cornflour, vinegars, free range egg yolk, black pepper, lemon juice, sugar, salt, mustard seeds), tomato (7%), cucumber (6%), lettuce (5%).",
-    "allergens": "Wheat (gluten), barley, egg, mustard.",
+    "ingredients": "Malted bread (wheat flour (wheat flour, calcium carbonate, folic acid, iron, niacin, thiamin), water, wheat bran, malted wheat flakes, wheat gluten, malted wheat flour, yeast, salt, malted barley flour, emulsifiers (mono- and diglycerides of fatty acids, mono- and diacetyl tartaric acid esters of mono- and diglycerides of fatty acids), rapeseed oil, flour treatment agent (ascorbic acid), wheat flour, wheat starch), sliced cooked chicken breast (27%) (chicken breast, rice starch, salt), black pepper mayonnaise (13%) (water, rapeseed oil, cornflour, spirit vinegar, pasteurised free range egg yolk, black pepper, concentrated lemon juice, sugar, white wine vinegar, salt, mustard seeds), tomato (7%), cucumber (6%), lettuce (5%)",
+    "allergens": "Wheat (gluten), barley, egg, mustard",
     "prep": [
       "Ready to eat."
     ],
@@ -952,8 +952,8 @@
       "protein": "20.9",
       "salt": "1.60"
     },
-    "ingredients": "Malted bread (wheat flour, water, wheat bran, malted wheat flakes, yeast, salt, malted barley flour, rapeseed oil, and others), tomatoes 17%, Beechwood smoked bacon 16%, mayonnaise, lettuce 8%",
-    "allergens": "Gluten (wheat, barley), egg (inferred from ingredients)",
+    "ingredients": "Malted bread (wheat flour (wheat flour, calcium carbonate, folic acid, iron, niacin, thiamin), water, wheat bran, malted wheat flakes, wheat gluten, malted wheat flour, yeast, salt, malted barley flour, emulsifiers (mono- and diglycerides of fatty acids, mono- and diacetyl tartaric acid esters of mono- and diglycerides of fatty acids), rapeseed oil, flour treatment agent (ascorbic acid), wheat flour, wheat starch), tomatoes (17%), Beechwood smoked bacon (16%) (pork belly, sugar, salt, antioxidant: sodium ascorbate, preservative: sodium nitrite), mayonnaise (water, rapeseed oil, cornflour, spirit vinegar, pasteurised free range egg yolk, concentrated lemon juice, sugar, white wine vinegar, salt, mustard seeds), lettuce (8%)",
+    "allergens": "Wheat (gluten), barley, egg, mustard",
     "prep": [
       "Ready to eat, serve chilled"
     ],
@@ -997,8 +997,8 @@
       "protein": "16.6",
       "salt": "0.95"
     },
-    "ingredients": "Oatmeal bread (wheat flour, water, oatmeal, wheat bran, yeast, salt, wheat gluten, emulsifiers, malted barley flour, rapeseed oil, wheat starch), skipjack tuna 25% (tuna, water, salt), mayonnaise (water, rapeseed oil, cornflour, spirit vinegar, free range egg yolk, sugar, white wine vinegar, lemon juice, salt, mustard seeds)",
-    "allergens": "Cereals containing gluten (wheat, oats, barley), fish, egg, mustard",
+    "ingredients": "Oatmeal bread (wheat flour (wheat flour, calcium carbonate, folic acid, iron, niacin, thiamin), water, oatmeal, wheat bran, yeast, salt, wheat gluten, emulsifiers (mono- and diglycerides of fatty acids, mono- and diacetyl tartaric acid esters of mono- and diglycerides of fatty acids), malted barley flour, rapeseed oil, flour treatment agent (ascorbic acid), wheat starch), skipjack tuna (25%) (skipjack tuna (Katsuwonus pelamis) (fish), water, salt), mayonnaise (water, rapeseed oil, cornflour, spirit vinegar, pasteurised free range egg yolk, sugar, white wine vinegar, concentrated lemon juice, salt, mustard seeds)",
+    "allergens": "Wheat (gluten), oats, barley, fish, egg, mustard",
     "prep": [
       "Ready to eat, serve chilled"
     ],
@@ -1042,7 +1042,7 @@
       "protein": "28.9",
       "salt": "1.47"
     },
-    "ingredients": "Malted bread (wheat flour, water, wheat bran, malted barley flour, yeast, salt, rapeseed oil and others), sliced chicken breast (26%), black pepper mayonnaise (including free range egg yolk and mustard seeds), beechwood smoked bacon (11%)",
+    "ingredients": "Malted bread (wheat flour (wheat flour, calcium carbonate, folic acid, iron, niacin, thiamin), water, wheat bran, malted wheat flakes, wheat gluten, malted wheat flour, yeast, salt, malted barley flour, emulsifiers (mono- and diglycerides of fatty acids, mono- and diacetyl tartaric acid esters of mono- and diglycerides of fatty acids), rapeseed oil, flour treatment agent (ascorbic acid), wheat flour, wheat starch), sliced chicken breast (26%) (chicken breast, rice starch, salt), black pepper mayonnaise (water, rapeseed oil, cornflour, spirit vinegar, pasteurised free range egg yolk, ground black pepper, concentrated lemon juice, sugar, white wine vinegar, salt, mustard seeds), Beechwood smoked bacon (11%) (pork belly, sugar, salt, antioxidant: sodium ascorbate, preservative: sodium nitrite)",
     "allergens": "Wheat (gluten), barley, egg, mustard",
     "prep": [
       "Ready to eat, serve chilled"
@@ -1087,7 +1087,7 @@
       "protein": "21.9",
       "salt": "1.64"
     },
-    "ingredients": "White bread (wheat flour, water, yeast, salt, wheat gluten, rapeseed oil and other bread ingredients), medium rare British beef (27%), horseradish mayonnaise (16%), rocket, lettuce",
+    "ingredients": "White bread (wheat flour (wheat flour, calcium carbonate, folic acid, iron, niacin, thiamin), water, yeast, salt, wheat gluten, emulsifiers (mono- and diglycerides of fatty acids, mono- and diacetyl tartaric acid esters of mono- and diglycerides of fatty acids), rapeseed oil, flour treatment agent (ascorbic acid), wheat flour, wheat starch), medium rare British beef (27%) (beef, salt), horseradish mayonnaise (16%) (rapeseed oil, water, horseradish, spirit vinegar, sugar, single cream (milk), cornflour, pasteurised dried free range egg, salt, pasteurised free range egg yolk, thickener: xanthan gum, mustard flour, concentrated lemon juice, white wine vinegar, mustard seeds), rocket, lettuce",
     "allergens": "Wheat (gluten), milk, egg, mustard",
     "prep": [
       "Ready to eat, serve chilled"
@@ -1132,8 +1132,8 @@
       "protein": "21.3",
       "salt": "1.06"
     },
-    "ingredients": "Malted bread (wheat-based, with barley and rapeseed oil), skipjack tuna (27%), sweetcorn (16%), black pepper mayonnaise (includes free range egg yolk and mustard seeds)",
-    "allergens": "Wheat/gluten, barley, fish, egg, mustard (inferred from ingredients)",
+    "ingredients": "Malted bread (wheat flour (wheat flour, calcium carbonate, folic acid, iron, niacin, thiamin), water, wheat bran, malted wheat flakes, wheat gluten, malted wheat flour, yeast, salt, malted barley flour, emulsifiers (mono- and diglycerides of fatty acids, mono- and diacetyl tartaric acid esters of mono- and diglycerides of fatty acids), rapeseed oil, flour treatment agent (ascorbic acid), wheat flour, wheat starch), skipjack tuna (27%) (skipjack tuna (Katsuwonus pelamis) (fish), water, salt), sweetcorn (16%) (sweetcorn, salt), black pepper mayonnaise (water, rapeseed oil, cornflour, pasteurised free range egg yolk, spirit vinegar, salt, ground black pepper, concentrated lemon juice, sugar, white wine vinegar, mustard seeds)",
+    "allergens": "Wheat (gluten), barley, fish, egg, mustard",
     "prep": [
       "Ready to eat, serve chilled"
     ],
@@ -1177,8 +1177,8 @@
       "protein": "20.6",
       "salt": "1.01"
     },
-    "ingredients": "Malted bread (wheat flour, water, malted wheat and barley, yeast, salt, rapeseed oil, emulsifiers, and other flour treatments), diced chicken breast (27%), sweetcorn (16%), black pepper mayonnaise (water, rapeseed oil, cornflour, vinegar, free range egg yolk, black pepper, lemon juice, sugar, salt, mustard seeds)",
-    "allergens": "Gluten (wheat, barley), egg, mustard (inferred from ingredients)",
+    "ingredients": "Malted bread (wheat flour (wheat flour, calcium carbonate, folic acid, iron, niacin, thiamin), water, wheat bran, malted wheat flakes, wheat gluten, malted wheat flour, yeast, salt, malted barley flour, emulsifiers (mono- and diglycerides of fatty acids, mono- and diacetyl tartaric acid esters of mono- and diglycerides of fatty acids), rapeseed oil, flour treatment agent (ascorbic acid), wheat flour, wheat starch), diced chicken breast (27%) (chicken breast, rice starch, salt), sweetcorn (16%) (sweetcorn, salt), black pepper mayonnaise (water, rapeseed oil, cornflour, spirit vinegar, pasteurised free range egg yolk, ground black pepper, concentrated lemon juice, sugar, white wine vinegar, salt, mustard seeds)",
+    "allergens": "Wheat (gluten), barley, egg, mustard",
     "prep": [
       "Ready to eat, serve chilled"
     ],
