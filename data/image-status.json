@@ -322,5 +322,41 @@
     "file": "images/sbry-vanilla-custard-ttd.jpg",
     "src": "https://assets.sainsburys-groceries.co.uk/gol/6259624/1/640x640.jpg",
     "at": "2026-12-08 17:08 UTC"
+  },
+  "sbry-7665209": {
+    "ok": true,
+    "file": "images/sbry-7665209.jpg",
+    "src": "https://assets.sainsburys-groceries.co.uk/gol/7665209/1/640x640.jpg",
+    "at": "2026-12-08 18:27 UTC"
+  },
+  "sbry-8117251": {
+    "ok": true,
+    "file": "images/sbry-8117251.jpg",
+    "src": "https://assets.sainsburys-groceries.co.uk/gol/8117251/1/640x640.jpg",
+    "at": "2026-12-08 18:27 UTC"
+  },
+  "sbry-302630": {
+    "ok": true,
+    "file": "images/sbry-302630.jpg",
+    "src": "https://assets.sainsburys-groceries.co.uk/gol/302630/1/640x640.jpg",
+    "at": "2026-12-08 18:27 UTC"
+  },
+  "sbry-8256081": {
+    "ok": true,
+    "file": "images/sbry-8256081.jpg",
+    "src": "https://assets.sainsburys-groceries.co.uk/gol/8256081/1/640x640.jpg",
+    "at": "2026-12-08 18:27 UTC"
+  },
+  "sbry-8265627": {
+    "ok": true,
+    "file": "images/sbry-8265627.jpg",
+    "src": "https://assets.sainsburys-groceries.co.uk/gol/8265627/1/640x640.jpg",
+    "at": "2026-12-08 18:27 UTC"
+  },
+  "sbry-62": {
+    "ok": true,
+    "file": "images/sbry-62.jpg",
+    "src": "https://assets.sainsburys-groceries.co.uk/gol/62/image.jpg",
+    "at": "2026-12-08 18:27 UTC"
   }
 }
