@@ -29,7 +29,7 @@
   let byId = {};
   let config = { gbpHuf: 420, categories: [], updated: '' };
   let imgStatus = {};
-  let plan = { titles: [] };
+  let plan = { titles: [], hidden: [] };
   let openId = null;
   let lastFocus = null;
   let dialog = null;
@@ -97,6 +97,7 @@
     const str = (s) => String(s == null ? '' : s).trim().slice(0, 80);
     const ids = (a) => Array.isArray(a) ? Array.from(new Set(a.filter((x) => typeof x === 'string'))) : [];
     return {
+      hidden: ids(o.hidden),
       titles: o.titles.map((t) => ({
         id: str(t && t.id) || uid(),
         name: str(t && t.name) || 'Untitled',
@@ -114,10 +115,11 @@
       const raw = localStorage.getItem(PLAN_KEY);
       if (raw) { const p = normalizePlan(JSON.parse(raw)); if (p) return p; }
     } catch (e) { /* fall through */ }
-    return { titles: [] };
+    return { titles: [], hidden: [] };
   }
+  const planJson = () => JSON.stringify({ titles: plan.titles, hidden: plan.hidden || [] });
   function savePlan() {
-    try { localStorage.setItem(PLAN_KEY, JSON.stringify({ titles: plan.titles })); }
+    try { localStorage.setItem(PLAN_KEY, planJson()); }
     catch (e) { toast('Could not save the plan on this device.'); }
     setMeta({ updatedAt: Date.now(), dirty: true });
     scheduleSync();
@@ -141,7 +143,7 @@
     if (!sync || !sync.user) return;
     const m = getMeta() || { updatedAt: Date.now() };
     try {
-      await sync.save(JSON.stringify({ titles: plan.titles }), m.updatedAt);
+      await sync.save(planJson(), m.updatedAt);
       setMeta({ updatedAt: m.updatedAt, dirty: false });
       syncMsg = 'Saved online';
     } catch (e) {
@@ -168,7 +170,7 @@
     if (!remote) return;
     const useRemote = () => {
       plan = remote;
-      try { localStorage.setItem(PLAN_KEY, JSON.stringify({ titles: plan.titles })); } catch (e) { /* ignore */ }
+      try { localStorage.setItem(PLAN_KEY, planJson()); } catch (e) { /* ignore */ }
       setMeta({ updatedAt: r.updatedAt, dirty: false });
       syncMsg = sync.user ? 'Saved online' : '';
       render();
@@ -362,9 +364,10 @@
     '<div class="zone grid" data-zone="' + esc(key) + '">' + arrange(list).map((p) => card(p, key)).join('') + '</div>';
 
   // ---------- views ----------
+  const shown = () => products.filter((p) => !(plan.hidden || []).includes(p.id));
   function mealsHtml() {
     const placed = placedIds();
-    const unsorted = products.filter((p) => !placed.has(p.id));
+    const unsorted = shown().filter((p) => !placed.has(p.id));
     let h = '';
     if (!plan.titles.length) {
       h += '<p class="note">Add a meal title, then drag products into it. Press and hold a card to drag it, or tap the ⋯ on a card to move or copy it.</p>';
@@ -390,10 +393,10 @@
 
   function catsHtml() {
     const order = (config.categories || []).slice();
-    products.forEach((p) => { if (p.category && order.indexOf(p.category) < 0) order.push(p.category); });
+    shown().forEach((p) => { if (p.category && order.indexOf(p.category) < 0) order.push(p.category); });
     let h = '';
     order.forEach((c) => {
-      const list = arrange(products.filter((p) => p.category === c));
+      const list = arrange(shown().filter((p) => p.category === c));
       if (!list.length) return;
       h += '<section class="catsec"><h2 class="cathead">' + esc(c) + ' <span>' + list.length + '</span></h2>' +
         '<div class="grid">' + list.map((p) => card(p, '')).join('') + '</div></section>';
@@ -403,7 +406,7 @@
 
   function render() {
     destroySortables();
-    const stores = ['All'].concat(Array.from(new Set(products.map((p) => p.store))));
+    const stores = ['All'].concat(Array.from(new Set(shown().map((p) => p.store))));
     const mode = SORTS[state.sort];
     app.innerHTML =
       '<header class="top"><h1><img src="icons/mark.svg" alt="" width="36" height="36">basketcase</h1>' +
@@ -524,9 +527,11 @@
       ? [{ label: 'Move to…', value: 'move' }, { label: 'Copy to…', value: 'copy' }, { label: 'Remove from here', value: 'remove' }]
       : [{ label: 'Add to a meal…', value: 'copy' }];
     opts.push({ label: 'Open details', value: 'open' });
+    opts.push({ label: 'Delete product…', value: 'delete', danger: true });
     const a = await choose(p.name, opts);
     if (!a) return;
     if (a === 'open') { openSheet(id); return; }
+    if (a === 'delete') { deleteProduct(id); return; }
     if (a === 'remove') { removeFrom(key, id); commit(); return; }
     const dests = destinations().filter((d) => d.key !== key);
     if (!dests.length) { toast('Add a meal title first.'); return; }
@@ -536,6 +541,24 @@
     if (a === 'move' && inGroup) removeFrom(key, id);
     commit();
     toast((a === 'move' ? 'Moved to ' : 'Added to ') + zoneLabel(dest));
+  }
+  async function deleteProduct(id) {
+    const p = byId[id];
+    if (!p) return;
+    const ok = await choose('Delete "' + p.name + '"?', [
+      { label: 'Yes, delete it everywhere', value: 'y', danger: true }, { label: 'Cancel', value: null }]);
+    if (ok !== 'y') return;
+    const sure = await choose('Really delete it? This removes it from every meal on all your devices.', [
+      { label: 'Delete for good', value: 'y', danger: true }, { label: 'No, keep it', value: null }]);
+    if (sure !== 'y') return;
+    plan.titles.forEach((t) => {
+      t.items = t.items.filter((x) => x !== id);
+      t.subs.forEach((sb) => { sb.items = sb.items.filter((x) => x !== id); });
+    });
+    if (!plan.hidden) plan.hidden = [];
+    if (plan.hidden.indexOf(id) < 0) plan.hidden.push(id);
+    commit();
+    toast('Deleted.');
   }
   async function titleMenu(tid) {
     const t = findTitle(tid);
@@ -588,7 +611,7 @@
 
   // ---------- backup ----------
   function exportPlan() {
-    const blob = new Blob([JSON.stringify({ version: 1, titles: plan.titles }, null, 2)], { type: 'application/json' });
+    const blob = new Blob([JSON.stringify({ version: 1, titles: plan.titles, hidden: plan.hidden || [] }, null, 2)], { type: 'application/json' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
     a.download = 'basketcase-plan.json';
@@ -611,6 +634,8 @@
   }
 
   // ---------- product pop-up ----------
+  const ONION = /(onions?|leeks?|leaks?|garlic|chives?|shallots?|scallions?|alliums?|ramsons)/gi;
+  const flagOnion = (t) => esc(t).replace(ONION, '<b class="oniony">$1</b>');
   function sheetHtml(p) {
     const hasServing = !!p.perServing;
     const price = priceOf(p);
@@ -631,12 +656,13 @@
       (hasServing ? '<th>' + esc(p.servingLabel || 'Per serving') + '</th>' : '') +
       '<th>Per 100 g</th><th class="cust"><label><span class="sr">Amount in grams</span>' +
       '<input id="grams" type="number" inputmode="decimal" min="0" value="200">g</label></th></tr></thead><tbody>' + rows + '</tbody></table></details>' +
-      '<details open><summary>Ingredients</summary><p>' + (p.ingredients ? esc(p.ingredients) : 'Not listed on the store page.') + '</p>' +
+      '<details open><summary>Ingredients</summary><p>' + (p.ingredients ? flagOnion(p.ingredients) : 'Not listed on the store page.') + '</p>' +
       (p.allergens ? '<p><b>Allergens:</b> ' + esc(p.allergens) + '</p>' : '') + '</details>' +
       '<details open><summary>How to cook it</summary>' +
       (p.prep && p.prep.length ? '<ol>' + p.prep.map((s) => '<li>' + esc(s) + '</li>').join('') + '</ol>' : '<p>No cooking instructions on the store page.</p>') +
       (p.storage ? '<p><b>Storage:</b> ' + esc(p.storage) + '</p>' : '') + '</details>' +
-      '<p class="small"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">Open on the store site</a> for today\'s price. Always check the pack for allergens.</p>';
+      '<p class="small"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">Open on the store site</a> for today\'s price. Always check the pack for allergens.</p>' +
+      '<button class="opt danger" data-delprod="' + esc(p.id) + '">Delete this product…</button>';
   }
   function updateCustom(p) {
     const input = document.getElementById('grams');
@@ -684,6 +710,8 @@
   root.addEventListener('click', (e) => {
     const o = e.target.closest('[data-opt]');
     if (o && dialog && dialog.options) { closeSheet(dialog.options[Number(o.dataset.opt)].value); return; }
+    const dp = e.target.closest('[data-delprod]');
+    if (dp) { const id = dp.dataset.delprod; closeSheet(null); deleteProduct(id); return; }
     if (e.target.closest('[data-close]')) closeSheet(null);
   });
   root.addEventListener('submit', (e) => {

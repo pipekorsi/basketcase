@@ -137,3 +137,6 @@ th.cust input{-moz-appearance:textfield;appearance:textfield}
 th.cust input::-webkit-outer-spin-button,th.cust input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .acctrow{align-items:center;gap:10px}
 .acct{flex:1 1 140px;min-width:0;overflow-wrap:anywhere}
+
+.oniony{color:var(--danger);font-weight:800;background:var(--tag1bg);border-radius:3px;padding:0 2px}
+.sheet>.opt.danger{align-self:flex-start;margin-top:4px}
