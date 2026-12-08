@@ -874,51 +874,6 @@
     }
   },
   {
-    "id": "sbry-free-range-egg-cress",
-    "store": "Sainsbury's",
-    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-free-range-egg-cress-on-malted-bread-sandwich",
-    "name": "Sainsbury's Free Range Egg & Cress on Malted Bread Sandwich",
-    "category": "Sandwiches",
-    "size": "1 sandwich",
-    "price": {
-      "gbp": 1.8,
-      "unit": "£1.80/ea",
-      "nectarGbp": null,
-      "asOf": "2026-10-14"
-    },
-    "servingLabel": "1 sandwich",
-    "per100": {
-      "kcal": "184kcal",
-      "fat": "8.0g",
-      "sat": "1.7g",
-      "carbs": "16.2g",
-      "sugars": "1.4g",
-      "fibre": "3.1g",
-      "protein": "10.4g",
-      "salt": "0.68g"
-    },
-    "perServing": {
-      "kcal": "326kcal",
-      "fat": "14.2g",
-      "sat": "2.9g",
-      "carbs": "28.6g",
-      "sugars": "2.4g",
-      "fibre": "5.5g",
-      "protein": "18.4g",
-      "salt": "1.20g"
-    },
-    "ingredients": "Malted bread (wheat flour, water, wheat bran, yeast, salt, rapeseed oil and other malted wheat and barley components), whole free range egg (38%), mayonnaise (including egg yolk, rapeseed oil, mustard seeds), cress (4.5%), salt, ground black pepper",
-    "allergens": "Wheat, barley (gluten), egg, mustard",
-    "prep": [
-      "Ready to eat, serve chilled"
-    ],
-    "storage": "Keep refrigerated. Consume immediately once opened. Do not exceed the use-by date.",
-    "image": {
-      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7797628/1/640x640.jpg",
-      "inferred": true
-    }
-  },
-  {
     "id": "sbry-smoked-ham-cheddar",
     "store": "Sainsbury's",
     "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-smoked-ham-cheddar-on-malted-bread-sandwich",
