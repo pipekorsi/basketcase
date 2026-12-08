@@ -165,8 +165,8 @@
       "protein": "18.4",
       "salt": "1.20"
     },
-    "ingredients": "Malted bread (wheat flour, water, wheat bran, malted wheat and barley flours, wheat gluten, yeast, salt, emulsifiers, rapeseed oil), free range whole egg (38%), mayonnaise (water, rapeseed oil, cornflour, vinegars, free range egg yolk, lemon juice, sugar, salt, mustard seeds), cress (4.5%), salt, ground black pepper. Summarised, so check the pack.",
-    "allergens": null,
+    "ingredients": "Malted bread (wheat flour (with calcium carbonate, folic acid, iron, niacin, thiamin), water, wheat bran, malted wheat flakes, wheat gluten, malted wheat flour, yeast, salt, malted barley flour, emulsifiers (mono- and diglycerides of fatty acids, mono- and diacetyl tartaric acid esters of mono- and diglycerides of fatty acids), rapeseed oil, flour treatment agent (ascorbic acid), wheat starch), whole free range egg (38%), mayonnaise (water, rapeseed oil, cornflour, spirit vinegar, pasteurised free range egg yolk, concentrated lemon juice, white wine vinegar, sugar, salt, mustard seeds), cress (4.5%), salt, ground black pepper",
+    "allergens": "Wheat (gluten), barley, egg, mustard",
     "prep": [
       "Ready to eat."
     ],
@@ -211,8 +211,8 @@
       "protein": "18.6",
       "salt": "1.99"
     },
-    "ingredients": "Oatmeal bread (wheat flour, water, oatmeal, wheat bran, yeast, salt, wheat gluten, emulsifiers, malted barley flour, rapeseed oil, ascorbic acid), smoked salmon (28%), mayonnaise, full fat and reduced fat soft cheese (cows' milk), cornflour, lemon juice, ground black pepper. Summarised, so check the pack.",
-    "allergens": "Wheat, oatmeal, barley, fish, egg, milk, mustard.",
+    "ingredients": "Oatmeal bread (wheat flour, water, oatmeal, wheat bran, yeast, salt, wheat gluten, emulsifiers, malted barley flour, rapeseed oil, flour treatment agent), smoked salmon (28%) (salmon, salt, sugar), mayonnaise (water, rapeseed oil, cornflour, vinegars, free range egg yolk, lemon juice, sugar, salt, mustard seeds), full fat soft cheese (8%) (cows' milk, sea salt), reduced fat soft cheese (3.5%) (cows' milk, sea salt), cornflour, lemon juice, ground black pepper",
+    "allergens": "Wheat (gluten), oats, barley, fish, egg, milk, mustard",
     "prep": [
       "Ready to eat."
     ],
