@@ -247,8 +247,7 @@
   function mealsHtml() {
     const placed = placedIds();
     const unsorted = products.filter((p) => !placed.has(p.id));
-    let h = '<details class="tray"' + (state.trayOpen ? ' open' : '') + '><summary>Unsorted (' + unsorted.length + ')</summary>' +
-      zoneHtml('tray', unsorted) + '</details>';
+    let h = '';
     if (!plan.titles.length) {
       h += '<p class="note">Add a meal title, then drag products into it. Press and hold a card to drag it, or tap the ⋯ on a card to move or copy it.</p>';
     }
@@ -266,6 +265,8 @@
       h += '</section>';
     });
     h += '<button class="addtitle" data-addtitle>+ Add meal title</button>';
+    h += '<details class="tray"' + (state.trayOpen ? ' open' : '') + '><summary>Unsorted (' + unsorted.length + ')</summary>' +
+      zoneHtml('tray', unsorted) + '</details>';
     return h;
   }
 
