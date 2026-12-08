@@ -2,31 +2,24 @@
   'use strict';
 
   const SORTS = [
-    { label: 'Default order', key: null, dir: 1 },
-    { label: 'Calories, low to high', key: 'kcal', dir: 1 },
-    { label: 'Protein, high to low', key: 'protein', dir: -1 },
-    { label: 'Carbs, low to high', key: 'carbs', dir: 1 },
-    { label: 'Fat, low to high', key: 'fat', dir: 1 },
-    { label: 'Fibre, high to low', key: 'fibre', dir: -1 },
-    { label: 'Price, low to high', key: 'price', dir: 1 }
+    { label: 'Default', key: null, dir: 1 },
+    { label: 'Calories ↑', key: 'kcal', dir: 1 },
+    { label: 'Protein ↓', key: 'protein', dir: -1 },
+    { label: 'Carbs ↑', key: 'carbs', dir: 1 },
+    { label: 'Fat ↑', key: 'fat', dir: 1 },
+    { label: 'Fibre ↓', key: 'fibre', dir: -1 },
+    { label: 'Price ↑', key: 'price', dir: 1 }
   ];
   const ROWS = [
     ['kcal', 'Energy', 'kcal'], ['fat', 'Fat', 'g'], ['sat', 'of which saturates', 'g'],
     ['carbs', 'Carbohydrate', 'g'], ['sugars', 'of which sugars', 'g'], ['fibre', 'Fibre', 'g'],
     ['protein', 'Protein', 'g'], ['salt', 'Salt', 'g']
   ];
-  const icon = (color, paths) =>
-    '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="' + color +
-    '" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + paths + '</svg>';
-  const ICONS = {
-    protein: icon('#A8402F', '<path d="M5 10c0-3 3-6 7-6 5 0 8 3 8 7 0 5-4 9-9 9-4 0-6-3-6-6z"/><circle cx="13" cy="11" r="2.4"/>'),
-    fat: icon('#6F6A12', '<path d="M10 2h4v3l1.5 3v12a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2V8L10 5z"/><path d="M8.5 12h7M8.5 17h7"/>'),
-    carbs: icon('#8A5A1C', '<path d="M4 10a3 3 0 0 1 2-5h12a3 3 0 0 1 2 5v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M9 11v4M15 11v4"/>'),
-    fibre: icon('#3A7A33', '<path d="M5 19C5 10 10 4 20 4c0 10-5 16-13 16"/><path d="M5 19c3-4 6-7 10-9"/>')
-  };
-  const PLATE = '<svg width="68" height="68" viewBox="0 0 72 72" aria-hidden="true"><ellipse cx="36" cy="46" rx="30" ry="12" fill="#CFC5AE" opacity=".55"/><path d="M8 40a28 22 0 0 0 56 0z" fill="#CFC5AE"/><circle cx="26" cy="30" r="5" fill="#CFC5AE" opacity=".7"/><circle cx="40" cy="26" r="6" fill="#CFC5AE" opacity=".7"/></svg>';
+  const NI = window.NUTRIENT_ICONS || {};
+  const ICONS = { protein: NI.protein || '', fat: NI.fat || '', carbs: NI.carbs || '', fibre: NI.fibre || '' };
+  const PLATE = '<svg width="68" height="68" viewBox="0 0 72 72" aria-hidden="true"><ellipse cx="36" cy="46" rx="30" ry="12" fill="var(--plate)" opacity=".55"/><path d="M8 40a28 22 0 0 0 56 0z" fill="var(--plate)"/><circle cx="26" cy="30" r="5" fill="var(--plate)" opacity=".7"/><circle cx="40" cy="26" r="6" fill="var(--plate)" opacity=".7"/></svg>';
   const CYCLE = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-4M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14 4M20 20v-4h-4"/></svg>';
-  const CLOSE = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" stroke="#1F2A24" stroke-width="2" stroke-linecap="round" fill="none"/></svg>';
+  const CLOSE = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>';
   const DOTS = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>';
 
   // ---------- state ----------
@@ -288,16 +281,16 @@
     const stores = ['All'].concat(Array.from(new Set(products.map((p) => p.store))));
     const mode = SORTS[state.sort];
     app.innerHTML =
-      '<div><h1>basketcase</h1><p class="sub">Easy things to cook from the shelves. Check the date on each price.</p></div>' +
+      '<header class="top"><h1><img src="icons/mark.svg" alt="" width="36" height="36">basketcase</h1>' +
       '<div class="seg" role="group" aria-label="View">' +
       '<button data-view="meals" aria-pressed="' + (state.view === 'meals') + '">Meals</button>' +
-      '<button data-view="cats" aria-pressed="' + (state.view === 'cats') + '">Categories</button></div>' +
-      '<div class="chips">' +
-      stores.map((s) => '<button class="chip store" data-store="' + esc(s) + '" aria-pressed="' + (state.store === s) + '">' + (s === 'All' ? 'All stores' : esc(s)) + '</button>').join('') +
+      '<button data-view="cats" aria-pressed="' + (state.view === 'cats') + '">Categories</button></div></header>' +
+      '<div class="bar"><div class="chips">' +
+      stores.map((s) => '<button class="chip store" data-store="' + esc(s) + '" aria-pressed="' + (state.store === s) + '">' + (s === 'All' ? 'All' : esc(s)) + '</button>').join('') +
       '</div>' +
-      '<button class="sort" data-sort data-active="' + (state.sort !== 0) + '" aria-label="Sort order: ' + esc(mode.label) + '. Tap to change.">' + CYCLE + '<span>Sort: ' + esc(mode.label) + '</span></button>' +
+      '<button class="sort" data-sort data-active="' + (state.sort !== 0) + '" aria-label="Sort order: ' + esc(mode.label) + '. Tap to change.">' + CYCLE + '<span>' + esc(mode.label) + '</span></button></div>' +
       (state.view === 'meals' ? mealsHtml() : catsHtml()) +
-      '<p class="note">Forint amounts are rough, at about ' + esc(config.gbpHuf) + ' Ft per £1. Prices come from store pages and may be out of date. Always check the pack for allergens.' +
+      '<p class="note">Easy things to cook from the shelves. Forint amounts are rough, at about ' + esc(config.gbpHuf) + ' Ft per £1. Prices come from store pages and may be out of date. Always check the pack for allergens.' +
       (config.updated ? ' List updated ' + esc(dateText(config.updated)) + '.' : '') + '</p>' +
       (state.view === 'meals' ? '<div class="backup"><button class="chip" data-export>Export plan</button><button class="chip" data-import>Import plan</button>' +
         '<input id="importfile" type="file" accept=".json,application/json" hidden></div>' : '');
