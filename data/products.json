@@ -2358,5 +2358,249 @@
       "remote": "https://assets.sainsburys-groceries.co.uk/gol/6259624/1/640x640.jpg",
       "inferred": true
     }
+  },
+  {
+    "id": "sbry-7665209",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-asparagus-sugar-snaps-tenderstem-broccoli-200g",
+    "name": "Sainsbury's Asparagus, Sugar Snaps & Tenderstem Broccoli 200g",
+    "category": "Veg & salad",
+    "size": "200g",
+    "price": {
+      "gbp": 2.4,
+      "unit": "£12.00/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": null,
+    "per100": {
+      "kcal": "34",
+      "fat": "<0.5",
+      "sat": "<0.1",
+      "carbs": "3.2",
+      "sugars": "2.5",
+      "fibre": "2.4",
+      "protein": "3.4",
+      "salt": "<0.01"
+    },
+    "perServing": null,
+    "ingredients": "Sugar snap peas, Tenderstem broccoli, asparagus (page description)",
+    "allergens": null,
+    "prep": [
+      "Stir-fry: heat 5ml oil, add veg, stir 4-5 min",
+      "Steam: 4 min",
+      "Hob: boil, add veg, simmer 3 min, drain"
+    ],
+    "storage": "Refrigerate. Wash before use.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/7665209/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-8117251",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-radish-240g",
+    "name": "Sainsbury's Radish 240g",
+    "category": "Veg & salad",
+    "size": "240g",
+    "price": {
+      "gbp": 0.56,
+      "unit": "£2.33/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": null,
+    "per100": {
+      "kcal": "14",
+      "fat": "<0.5",
+      "sat": "0.2",
+      "carbs": "1.3",
+      "sugars": "1.3",
+      "fibre": "0.9",
+      "protein": "0.7",
+      "salt": "0.05"
+    },
+    "perServing": null,
+    "ingredients": "Radish",
+    "allergens": null,
+    "prep": [],
+    "storage": "Keep refrigerated. Wash before use.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8117251/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-302630",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-large-ripe-ready-avocado",
+    "name": "Sainsbury's Large Ripe & Ready Avocado",
+    "category": "Veg & salad",
+    "size": "1 avocado",
+    "price": {
+      "gbp": 0.95,
+      "unit": "95p/ea",
+      "nectarGbp": null,
+      "asOf": "2026-10-23"
+    },
+    "servingLabel": "1 avocado",
+    "per100": {
+      "kcal": "197",
+      "fat": "19.5",
+      "sat": "4.1",
+      "carbs": "1.9",
+      "sugars": "<0.5",
+      "fibre": "3.4",
+      "protein": "1.9",
+      "salt": "0.02"
+    },
+    "perServing": null,
+    "ingredients": "Avocado",
+    "allergens": "None",
+    "prep": [
+      "Serve at room temperature for best flavour"
+    ],
+    "storage": "Refrigerate for freshness. Wash before use.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/302630/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-8256081",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-225g-peas-spring-greens-edamame-sugar-snaps-taste-the-difference",
+    "name": "Sainsbury's Peas, Spring Greens, Edamame & Sugar Snaps, Taste the Difference 225g",
+    "category": "Veg & salad",
+    "size": "225g",
+    "price": {
+      "gbp": 3.3,
+      "unit": "£14.67/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "½ pack",
+    "per100": {
+      "kcal": "116",
+      "fat": "5.9",
+      "sat": "1.9",
+      "carbs": "6.4",
+      "sugars": "1.5",
+      "fibre": "5.2",
+      "protein": "6.7",
+      "salt": "0.12"
+    },
+    "perServing": {
+      "kcal": "114",
+      "fat": "5.8",
+      "sat": "1.9",
+      "carbs": "6.3",
+      "sugars": "1.5",
+      "fibre": "5.1",
+      "protein": "6.6",
+      "salt": "0.12"
+    },
+    "ingredients": "Peas, spring greens, edamame beans, sugar snap peas, soy/ginger/dried garlic butter preparation (cow's butter, soy sauce, ginger purée, garlic powder, cornflour, salt, ginger powder)",
+    "allergens": "Soya, milk, wheat (gluten, via soy sauce)",
+    "prep": [
+      "Microwave: 800W 3 min / 900W 2 min 30, stir, stand 1 min",
+      "Or pan-fry from chilled: 5ml oil, add veg, add the butter for the last minute, ~5 min"
+    ],
+    "storage": "Keep refrigerated. Once opened use within 48 hours. Do not freeze.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8256081/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-8265627",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-220g-babycorn-pak-choi-stir-fry-taste-the-difference",
+    "name": "Sainsbury's Babycorn & Pak Choi Stir Fry, Taste the Difference 220g",
+    "category": "Veg & salad",
+    "size": "220g",
+    "price": {
+      "gbp": 2.8,
+      "unit": "£12.73/kg",
+      "nectarGbp": null,
+      "asOf": "2026-12-08"
+    },
+    "servingLabel": "½ pack",
+    "per100": {
+      "kcal": "69",
+      "fat": "4.7",
+      "sat": "0.6",
+      "carbs": "2.7",
+      "sugars": "2.3",
+      "fibre": "3.3",
+      "protein": "2.4",
+      "salt": "0.08"
+    },
+    "perServing": {
+      "kcal": "60",
+      "fat": "4.1",
+      "sat": "0.5",
+      "carbs": "2.3",
+      "sugars": "2.0",
+      "fibre": "2.9",
+      "protein": "2.1",
+      "salt": "0.07"
+    },
+    "ingredients": "Fine Beans, Pak Choi (16%), Collard Greens (16%), Babycorn (14%), Carrot, Tenderstem® Broccoli (9%), Salad Onions (7%), Chillies (5%), Ginger (2%), Garlic (2%)",
+    "allergens": null,
+    "prep": [
+      "Heat 1 tbsp oil in a pan or wok, stir-fry the vegetables except leaves and aromatics for 3 min, add leaves and aromatics, cook 2 min more"
+    ],
+    "storage": "Keep refrigerated. Once opened use within 24 hours. Do not freeze.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8265627/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-62",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-whole-cucumber",
+    "name": "Sainsbury's Whole Cucumber",
+    "category": "Veg & salad",
+    "size": "1 cucumber",
+    "price": {
+      "gbp": 1.09,
+      "unit": "£1.09/ea",
+      "nectarGbp": null,
+      "asOf": "2026-10-27"
+    },
+    "servingLabel": "per serving",
+    "per100": {
+      "kcal": "14",
+      "fat": "<0.5",
+      "sat": "<0.1",
+      "carbs": "1.1",
+      "sugars": "1.1",
+      "fibre": "0.7",
+      "protein": "1.0",
+      "salt": "<0.01"
+    },
+    "perServing": {
+      "kcal": "11",
+      "fat": "<0.5",
+      "sat": "<0.1",
+      "carbs": "0.9",
+      "sugars": "0.9",
+      "fibre": "0.6",
+      "protein": "0.8",
+      "salt": "<0.01"
+    },
+    "ingredients": "Cucumber",
+    "allergens": null,
+    "prep": [
+      "Serve at room temperature for best flavour"
+    ],
+    "storage": "Refrigerate. Wash before use.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/62/image.jpg",
+      "inferred": true
+    }
   }
 ]
