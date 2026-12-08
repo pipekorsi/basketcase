@@ -4,7 +4,7 @@
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
 import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut }
   from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
-import { getFirestore, doc, getDoc, setDoc }
+import { getFirestore, doc, getDoc, setDoc, onSnapshot }
   from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
 
 const firebaseConfig = {
@@ -31,6 +31,13 @@ const api = {
     if (!snap.exists()) return null;
     const d = snap.data();
     return { json: d.json, updatedAt: d.updatedAt || 0 };
+  },
+  // Calls cb with the saved plan now and whenever it changes (also from other devices).
+  subscribe(cb, onError) {
+    return onSnapshot(ref, (snap) => {
+      if (snap.metadata.hasPendingWrites) return; // our own write, not yet confirmed
+      cb(snap.exists() ? { json: snap.data().json, updatedAt: snap.data().updatedAt || 0 } : null);
+    }, () => { if (onError) onError(); });
   },
   save: (json, updatedAt) => setDoc(ref, { json, updatedAt, by: auth.currentUser ? auth.currentUser.email : null })
 };

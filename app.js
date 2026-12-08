@@ -153,6 +153,13 @@
     if (!sync || dragging || root.firstChild) return;
     let r;
     try { r = await sync.load(); } catch (e) { syncMsg = 'Offline: using the plan on this device.'; refreshAccount(); return; }
+    return reconcile(r);
+  }
+  let asking = false;
+  let pendingRemote;
+  async function reconcile(r) {
+    if (dragging || root.firstChild || asking) { pendingRemote = { r }; return; }
+    pendingRemote = undefined;
     const m = getMeta();
     const hasLocal = plan.titles.length > 0;
     if (!r) { if (sync.user && hasLocal) await pushPlan(); return; }
@@ -170,9 +177,11 @@
       // First time on this device: don't silently overwrite either side.
       if (!hasLocal) { useRemote(); return; }
       if (!sync.user) return;
+      asking = true;
       const c = await choose('This device has its own plan', [
         { label: 'Use the plan saved online', value: 'remote' },
         { label: 'Replace the online plan with this device\'s plan', value: 'local', danger: true }]);
+      asking = false;
       if (c === 'remote') useRemote();
       else if (c === 'local') { setMeta({ updatedAt: Date.now(), dirty: true }); await pushPlan(); }
       return;
@@ -219,11 +228,19 @@
       btn.disabled = false;
     }
   }
+  let subscribed = false;
+  function subscribeLive() {
+    if (subscribed || !sync || !sync.subscribe) return;
+    subscribed = true;
+    sync.subscribe((r) => { reconcile(r); }, () => { subscribed = false; });
+  }
+  setInterval(() => { if (pendingRemote && !dragging && !root.firstChild) reconcile(pendingRemote.r); }, 1500);
   function onSyncEvent() {
     sync = window.BasketSync || null;
     if (!sync || !loaded) return;
     if (!sync.user) syncMsg = '';
     if (!dragging && !root.firstChild) render();
+    subscribeLive();
     pullPlan();
   }
   window.addEventListener('basketsync', onSyncEvent);
@@ -707,7 +724,7 @@
     sync = window.BasketSync || null;
     loaded = true;
     render();
-    if (sync) pullPlan();
+    if (sync) { subscribeLive(); pullPlan(); }
   });
 
   if ('serviceWorker' in navigator) {
