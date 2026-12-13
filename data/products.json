@@ -3697,5 +3697,97 @@
       "remote": "https://assets.sainsburys-groceries.co.uk/gol/8271130/1/640x640.jpg",
       "inferred": true
     }
+  },
+  {
+    "id": "sbry-8266500",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/tilda-250g-beluga-lentils",
+    "name": "Tilda Beluga Lentils 250g",
+    "category": "Pasta & ready meals",
+    "size": "250g",
+    "price": {
+      "gbp": 2.0,
+      "unit": "£8.00/kg",
+      "nectarGbp": 1.5,
+      "asOf": "2026-12-13"
+    },
+    "servingLabel": "125g (½ pack)",
+    "per100": {
+      "kcal": "153",
+      "fat": "1.8",
+      "sat": "<0.5",
+      "carbs": "18",
+      "sugars": "<0.5",
+      "fibre": "7",
+      "protein": "12",
+      "salt": "0.6"
+    },
+    "perServing": {
+      "kcal": "191",
+      "fat": "2.3",
+      "sat": "<0.5",
+      "carbs": "23",
+      "sugars": "<0.5",
+      "fibre": "8.8",
+      "protein": "15",
+      "salt": "0.7"
+    },
+    "ingredients": "Cooked beluga lentils (97%) (water, beluga lentils), extra virgin olive oil (1.5%), salt (0.5%), emulsifier: sunflower lecithin",
+    "allergens": "May contain traces of cereals containing gluten, soya and mustard.",
+    "prep": [
+      "Microwave: tear the strip, 45 sec at 800W",
+      "Hob: 1 tbsp oil in a heated pan, add contents, medium heat, stir 2 min. Eat hot or cold"
+    ],
+    "storage": "Once opened keep refrigerated and use within 2 days.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/8266500/1/640x640.jpg",
+      "inferred": true
+    }
+  },
+  {
+    "id": "sbry-6296740",
+    "store": "Sainsbury's",
+    "url": "https://www.sainsburys.co.uk/groceries/product/sainsburys-green-lentils-in-water-400g-265g",
+    "name": "Sainsbury's Green Lentils in Water 400g (265g drained)",
+    "category": "Pasta & ready meals",
+    "size": "400g (265g drained)",
+    "price": {
+      "gbp": 0.5,
+      "unit": "£1.89/kg (drained)",
+      "nectarGbp": null,
+      "asOf": "2026-10-18"
+    },
+    "servingLabel": "½ can (drained)",
+    "per100": {
+      "kcal": "82",
+      "fat": "0.6",
+      "sat": "<0.1",
+      "carbs": "10.9",
+      "sugars": "<0.5",
+      "fibre": "4.4",
+      "protein": "6.1",
+      "salt": "0.03"
+    },
+    "perServing": {
+      "kcal": "109",
+      "fat": "0.8",
+      "sat": "<0.1",
+      "carbs": "14.4",
+      "sugars": "<0.5",
+      "fibre": "5.8",
+      "protein": "8.1",
+      "salt": "0.03"
+    },
+    "ingredients": "Green lentils (water, green lentils), water, firming agent: calcium chloride",
+    "allergens": null,
+    "prep": [
+      "Hob: heat gently in a saucepan, stirring, without boiling, 3-4 min, then drain",
+      "Microwave: 750W 3 min / 850W 2 min, stir halfway, stand 1 min, then drain"
+    ],
+    "storage": "Store in a cool, dry place. Once opened move to a non-metallic container, refrigerate and use within 2 days.",
+    "image": {
+      "remote": "https://assets.sainsburys-groceries.co.uk/gol/6296740/1/640x640.jpg",
+      "inferred": true
+    }
   }
 ]
