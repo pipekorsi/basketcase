@@ -241,6 +241,7 @@
   function onSyncEvent() {
     sync = window.BasketSync || null;
     if (!sync || !loaded) return;
+    offlineBar();
     if (!sync.user) syncMsg = '';
     if (!dragging && !root.firstChild) render();
     subscribeLive();
@@ -293,7 +294,32 @@
     });
     return out;
   }
-  function commit() { savePlan(); render(); }
+  // Nag when edits are not being saved online (signed out), so it can't go unnoticed.
+  let lastNag = 0;
+  async function nagSignedOut() {
+    lastNag = Date.now();
+    const v = await choose('You are NOT signed in. This change is saved only on this device, not online, and will not show on your other devices.',
+      [{ label: 'Sign in now', value: 'in' }, { label: 'Keep editing without saving online', value: null }]);
+    if (v === 'in') openLogin();
+  }
+  function offlineBar() {
+    let b = document.getElementById('offlinebar');
+    if (!b) {
+      b = document.createElement('div');
+      b.id = 'offlinebar';
+      b.hidden = true;
+      b.innerHTML = '<span class="offtxt"><b>Not signed in.</b> Changes are NOT saved online.</span><button type="button" class="offbtn">Sign in</button>';
+      document.body.insertBefore(b, document.body.firstChild);
+      b.querySelector('.offbtn').addEventListener('click', () => { if (sync && !root.firstChild) openLogin(); });
+    }
+    b.hidden = !(sync && sync.ready && !sync.user);
+    document.body.classList.toggle('signedout', !b.hidden);
+    return b;
+  }
+  function commit() {
+    savePlan(); render();
+    if (sync && sync.ready && !sync.user && Date.now() - lastNag > 5 * 60 * 1000) setTimeout(() => { if (!root.firstChild) nagSignedOut(); }, 150);
+  }
   function addTo(key, id) {
     const list = listFor(key);
     if (!list) return false;
@@ -430,6 +456,7 @@
     if (tray) tray.addEventListener('toggle', () => { state.trayOpen = tray.open; });
     if (state.view === 'meals') initSortables();
     applySel();
+    offlineBar();
   }
 
   // ---------- drag and drop ----------

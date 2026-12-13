@@ -154,3 +154,7 @@ body.selecting{padding-bottom:84px}
   .cardsel span{width:21px;height:21px;border-radius:11px}
 }
 #selbar .opt{min-height:44px;padding:0 12px;text-align:center;font-size:14px}
+
+#offlinebar{position:sticky;top:0;z-index:6;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:9px 14px;background:var(--danger);color:#fff;font-size:14px;text-align:center}
+#offlinebar[hidden]{display:none}
+#offlinebar .offbtn{min-height:34px;padding:0 16px;border-radius:17px;border:2px solid #fff;background:#fff;color:var(--danger);font-weight:700;font-size:14px}

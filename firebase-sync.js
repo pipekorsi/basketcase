@@ -45,6 +45,7 @@ window.BasketSync = api;
 let first = true;
 onAuthStateChanged(auth, (u) => {
   api.user = u ? { email: u.email } : null;
+  api.ready = true;
   window.dispatchEvent(new Event('basketsync'));
   first = false;
 });
